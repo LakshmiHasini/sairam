@@ -1,0 +1,6729 @@
+{
+  "version": 3,
+  "sources": [
+    "../../campus_voting_dapp/contract.py"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAkDQ;;AAAgB;AAAhB;AACA;;AAAgB;AAAhB;AACA;;AAAgB;AAAhB;AACA;;AAAgB;AAAhB;AACA;;AAAgB;AAAhB;AACA;;AAAmB;AAAnB;AACA;AAAe;AAAf;AACA;AAAe;AAAf;AACA;AAAe;AAAf;AACA;;AAAe;AAAf;AACA;;AAAgB;AAAhB;AACA;;AAA4B;;AAA5B;AACA;;AAAgB;AAAhB;AACA;;AAAmB;AAAnB;AACA;;AAAmB;AAAnB;AA/CR;;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;;;AAAA;;;;;;;;;;;;;;AAAA;AAAA;;AAAA;;;;;;AAAA;AAkDK;;AAAA;AAGkB;;AAAf;;AAA6B;AAA7B;AAHH;AAAA;;;;;AAKA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAgBU;;AAAc;;AAAd;AAAP;AACO;;AAAe;AAAf;AAAP;AACO;;AAAe;;AAAf;AAAP;AACA;;AAAA;AAEA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;;AAAA;;AAAA;AACA;AAAe;AAAf;AACA;AAAe;AAAf;AACA;AAAe;AAAf;AACA;;AAAe;AAAf;AACgB;;AAAA;;AAAA;AAAhB;;AAAA;AAAA;AACA;;AAA4B;;AAA5B;AACA;;AAAA;AAAA;AACA;;AAAmB;AAAnB;AACA;;AAAmB;AAAnB;AAEO;AAAA;;AAAA;AAAA;AArCV;AAAA;;AAAA;AAAA;AAAA;AAAA;AAAA;AAuCA;;;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAAA;AAUU;AAAA;;AAAA;AAAA;AAAoB;AAApB;AAAP;AACO;;AAA0B;AAAA;;AAAA;AAAA;AAA1B;AAAP;AACA;AAAA;AACiB;AAAA;;AAAA;AAAA;AAAV;AAAP;AAG8B;;AAAf;AAAA;;AAAA;AAAA;AACR;AAAP;AAGG;AAAA;;AAAA;AAAA;AAAX;;;AAEgB;;AAAY;AAAA;;AAAA;AAAA;AADc;;AAG9B;AACA;AAGW;;AAAf;;AAAA;;AAAA;AAAA;;AAAA;AAGa;AAAV;AAAX;;;AAC2B;AAAA;AAAA;AAAA;AAAe;AAAf;AAAf;AAAA;AAAA;AAQe;AAAA;;AAAA;AAAA;AAAmB;AAAnB;AAAnB;;AAAA;AAAA;AAxCH;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA;AAiCQ;AAAU;AAAV;AAAb;;;AAC2B;AAAA;AAAA;AAAA;AAAe;AAAf;AAAf;AAAA;AAAA;;;;AACC;AAAU;;AAAV;AAAb;;;AAC2B;AAAA;AAAA;AAAA;AAAe;AAAf;AAAf;AAAA;AAAA;;;;AAEe;AAAA;;AAAA;AAAA;AAAe;AAAf;AAAf;;AAAA;AAAA;;;;AAUY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AAJG;;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAHV;;AAAA;AAAA;AAAA;AAAA;AAAA;AA2BmB;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AAAA;AAAA;AAAA;;;AAAA;AAAA;AACY;AAAA;;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AACY;AAAA;;AAAA;AAAA;AAAZ;AATG;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;;AAAA;;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;;AAAA;AAAA;AAAA;AAhBV;;AAAA;AAAA;AAAA;AAAA;AAAA;AA4BA;;;AAAA;AAAA;AAAA;;AAAA;AAAA;AAGsB;AAAA;;AAAA;AAAyC;AAAzC;;AAAA;AAAZ;AAHV;;AAAA;AAAA;AAAA;AAAA;AAAA;AAQU;;AAAc;;AAAd;AAAP;AACA;;AAAmB;AAAnB;AAJH;;;;;;;;;;;;;;;;;;;AAAA;AAAA;AAAA",
+  "op_pc_offset": 0,
+  "pc_events": {
+    "1": {
+      "subroutine": "algopy.arc4.ARC4Contract.approval_program",
+      "params": {},
+      "block": "main",
+      "stack_in": [],
+      "op": "intcblock 0 1 2 8"
+    },
+    "7": {
+      "op": "bytecblock \"\" \"votes_a\" \"votes_b\" \"votes_c\" \"votes_d\" \"end_time\" \"token_id\" \"total_votes\" \"num_options\" \"poll_active\" \"hv\" 0x151f7c75 \"question\" \"option_a\" \"option_b\" \"option_c\" \"option_d\" \"creator\""
+    },
+    "157": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "159": {
+      "op": "bnz main_after_if_else@2",
+      "stack_out": []
+    },
+    "162": {
+      "op": "bytec 12 // \"question\"",
+      "defined_out": [
+        "\"question\""
+      ],
+      "stack_out": [
+        "\"question\""
+      ]
+    },
+    "164": {
+      "op": "bytec_0 // \"\"",
+      "defined_out": [
+        "\"\"",
+        "\"question\""
+      ],
+      "stack_out": [
+        "\"question\"",
+        "\"\""
+      ]
+    },
+    "165": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "166": {
+      "op": "bytec 13 // \"option_a\"",
+      "defined_out": [
+        "\"option_a\""
+      ],
+      "stack_out": [
+        "\"option_a\""
+      ]
+    },
+    "168": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "\"option_a\"",
+        "\"\""
+      ]
+    },
+    "169": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "170": {
+      "op": "bytec 14 // \"option_b\"",
+      "defined_out": [
+        "\"option_b\""
+      ],
+      "stack_out": [
+        "\"option_b\""
+      ]
+    },
+    "172": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "\"option_b\"",
+        "\"\""
+      ]
+    },
+    "173": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "174": {
+      "op": "bytec 15 // \"option_c\"",
+      "defined_out": [
+        "\"option_c\""
+      ],
+      "stack_out": [
+        "\"option_c\""
+      ]
+    },
+    "176": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "\"option_c\"",
+        "\"\""
+      ]
+    },
+    "177": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "178": {
+      "op": "bytec 16 // \"option_d\"",
+      "defined_out": [
+        "\"option_d\""
+      ],
+      "stack_out": [
+        "\"option_d\""
+      ]
+    },
+    "180": {
+      "op": "bytec_0 // \"\"",
+      "stack_out": [
+        "\"option_d\"",
+        "\"\""
+      ]
+    },
+    "181": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "182": {
+      "op": "bytec 8 // \"num_options\"",
+      "defined_out": [
+        "\"num_options\""
+      ],
+      "stack_out": [
+        "\"num_options\""
+      ]
+    },
+    "184": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"num_options\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"num_options\"",
+        "0"
+      ]
+    },
+    "185": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "186": {
+      "op": "bytec_1 // \"votes_a\"",
+      "defined_out": [
+        "\"votes_a\""
+      ],
+      "stack_out": [
+        "\"votes_a\""
+      ]
+    },
+    "187": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"votes_a\"",
+        "0"
+      ]
+    },
+    "188": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "189": {
+      "op": "bytec_2 // \"votes_b\"",
+      "defined_out": [
+        "\"votes_b\""
+      ],
+      "stack_out": [
+        "\"votes_b\""
+      ]
+    },
+    "190": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"votes_b\"",
+        "0"
+      ]
+    },
+    "191": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "192": {
+      "op": "bytec_3 // \"votes_c\"",
+      "defined_out": [
+        "\"votes_c\""
+      ],
+      "stack_out": [
+        "\"votes_c\""
+      ]
+    },
+    "193": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"votes_c\"",
+        "0"
+      ]
+    },
+    "194": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "195": {
+      "op": "bytec 4 // \"votes_d\"",
+      "defined_out": [
+        "\"votes_d\""
+      ],
+      "stack_out": [
+        "\"votes_d\""
+      ]
+    },
+    "197": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"votes_d\"",
+        "0"
+      ]
+    },
+    "198": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "199": {
+      "op": "bytec 5 // \"end_time\"",
+      "defined_out": [
+        "\"end_time\""
+      ],
+      "stack_out": [
+        "\"end_time\""
+      ]
+    },
+    "201": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"end_time\"",
+        "0"
+      ]
+    },
+    "202": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "203": {
+      "op": "bytec 17 // \"creator\"",
+      "defined_out": [
+        "\"creator\""
+      ],
+      "stack_out": [
+        "\"creator\""
+      ]
+    },
+    "205": {
+      "op": "global ZeroAddress",
+      "defined_out": [
+        "\"creator\"",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ],
+      "stack_out": [
+        "\"creator\"",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ]
+    },
+    "207": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "208": {
+      "op": "bytec 6 // \"token_id\"",
+      "defined_out": [
+        "\"token_id\""
+      ],
+      "stack_out": [
+        "\"token_id\""
+      ]
+    },
+    "210": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"token_id\"",
+        "0"
+      ]
+    },
+    "211": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "212": {
+      "op": "bytec 7 // \"total_votes\"",
+      "defined_out": [
+        "\"total_votes\""
+      ],
+      "stack_out": [
+        "\"total_votes\""
+      ]
+    },
+    "214": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"total_votes\"",
+        "0"
+      ]
+    },
+    "215": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "216": {
+      "op": "bytec 9 // \"poll_active\"",
+      "defined_out": [
+        "\"poll_active\""
+      ],
+      "stack_out": [
+        "\"poll_active\""
+      ]
+    },
+    "218": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"poll_active\"",
+        "0"
+      ]
+    },
+    "219": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "220": {
+      "block": "main_after_if_else@2",
+      "stack_in": [],
+      "op": "txn NumAppArgs",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "222": {
+      "op": "bz main_bare_routing@15",
+      "stack_out": []
+    },
+    "225": {
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "227": {
+      "op": "!",
+      "defined_out": [
+        "tmp%3#0"
+      ],
+      "stack_out": [
+        "tmp%3#0"
+      ]
+    },
+    "228": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "229": {
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "tmp%4#0"
+      ]
+    },
+    "231": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "232": {
+      "op": "pushbytess 0xef49af4a 0xf149b297 0xd1e23ef6 0x62091431 0xf4b41af8 0xbc1d4a5c // method \"create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64\", method \"vote(uint64)string\", method \"get_results()(uint64,uint64,uint64,uint64)\", method \"get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64)\", method \"get_voter_status(address)uint64\", method \"close_poll()string\"",
+      "defined_out": [
+        "Method(close_poll()string)",
+        "Method(create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64)",
+        "Method(get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64))",
+        "Method(get_results()(uint64,uint64,uint64,uint64))",
+        "Method(get_voter_status(address)uint64)",
+        "Method(vote(uint64)string)"
+      ],
+      "stack_out": [
+        "Method(create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64)",
+        "Method(vote(uint64)string)",
+        "Method(get_results()(uint64,uint64,uint64,uint64))",
+        "Method(get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64))",
+        "Method(get_voter_status(address)uint64)",
+        "Method(close_poll()string)"
+      ]
+    },
+    "264": {
+      "op": "txna ApplicationArgs 0",
+      "defined_out": [
+        "Method(close_poll()string)",
+        "Method(create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64)",
+        "Method(get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64))",
+        "Method(get_results()(uint64,uint64,uint64,uint64))",
+        "Method(get_voter_status(address)uint64)",
+        "Method(vote(uint64)string)",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "Method(create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64)",
+        "Method(vote(uint64)string)",
+        "Method(get_results()(uint64,uint64,uint64,uint64))",
+        "Method(get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64))",
+        "Method(get_voter_status(address)uint64)",
+        "Method(close_poll()string)",
+        "tmp%6#0"
+      ]
+    },
+    "267": {
+      "op": "match create_poll vote get_results get_poll_info get_voter_status close_poll",
+      "stack_out": []
+    },
+    "281": {
+      "op": "err"
+    },
+    "282": {
+      "block": "main_bare_routing@15",
+      "stack_in": [],
+      "op": "txn OnCompletion",
+      "defined_out": [
+        "tmp%7#0"
+      ],
+      "stack_out": [
+        "tmp%7#0"
+      ]
+    },
+    "284": {
+      "op": "switch main___algopy_default_create@16 main_opt_in@17",
+      "stack_out": []
+    },
+    "290": {
+      "op": "err"
+    },
+    "291": {
+      "block": "main_opt_in@17",
+      "stack_in": [],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "tmp%10#0"
+      ]
+    },
+    "293": {
+      "op": "assert",
+      "stack_out": []
+    },
+    "294": {
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "tmp%0#2"
+      ]
+    },
+    "296": {
+      "op": "bytec 10 // \"hv\"",
+      "defined_out": [
+        "\"hv\"",
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "tmp%0#2",
+        "\"hv\""
+      ]
+    },
+    "298": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"hv\"",
+        "0",
+        "tmp%0#2"
+      ],
+      "stack_out": [
+        "tmp%0#2",
+        "\"hv\"",
+        "0"
+      ]
+    },
+    "299": {
+      "op": "app_local_put",
+      "stack_out": []
+    },
+    "300": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "301": {
+      "op": "return",
+      "stack_out": []
+    },
+    "302": {
+      "block": "main___algopy_default_create@16",
+      "stack_in": [],
+      "op": "txn ApplicationID",
+      "defined_out": [
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "tmp%8#0"
+      ]
+    },
+    "304": {
+      "op": "!",
+      "defined_out": [
+        "tmp%9#0"
+      ],
+      "stack_out": [
+        "tmp%9#0"
+      ]
+    },
+    "305": {
+      "op": "return",
+      "defined_out": [],
+      "stack_out": []
+    },
+    "306": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.create_poll[routing]",
+      "params": {},
+      "block": "create_poll",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "309": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "310": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)",
+        "0"
+      ]
+    },
+    "311": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "aggregate%array_length%0#0"
+      ]
+    },
+    "312": {
+      "op": "intc_2 // 2",
+      "defined_out": [
+        "2",
+        "aggregate%array_length%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "aggregate%array_length%0#0",
+        "2"
+      ]
+    },
+    "313": {
+      "op": "+",
+      "defined_out": [
+        "add%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "add%0#0"
+      ]
+    },
+    "314": {
+      "op": "dig 1",
+      "stack_out": [
+        "tmp%0#0",
+        "add%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "316": {
+      "op": "len",
+      "defined_out": [
+        "add%0#0",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "add%0#0",
+        "len%0#0"
+      ]
+    },
+    "317": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "318": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "319": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0"
+      ]
+    },
+    "322": {
+      "op": "txna ApplicationArgs 2",
+      "defined_out": [
+        "question#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0"
+      ]
+    },
+    "325": {
+      "op": "dup",
+      "defined_out": [
+        "question#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "326": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "tmp%2#0 (copy)",
+        "0"
+      ]
+    },
+    "327": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%1#0",
+        "question#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "aggregate%array_length%1#0"
+      ]
+    },
+    "328": {
+      "op": "intc_2 // 2",
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "aggregate%array_length%1#0",
+        "2"
+      ]
+    },
+    "329": {
+      "op": "+",
+      "defined_out": [
+        "add%1#0",
+        "question#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "add%1#0"
+      ]
+    },
+    "330": {
+      "op": "dig 1",
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "add%1#0",
+        "tmp%2#0 (copy)"
+      ]
+    },
+    "332": {
+      "op": "len",
+      "defined_out": [
+        "add%1#0",
+        "len%1#0",
+        "question#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "add%1#0",
+        "len%1#0"
+      ]
+    },
+    "333": {
+      "op": "==",
+      "defined_out": [
+        "eq%1#0",
+        "question#0",
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "tmp%2#0",
+        "eq%1#0"
+      ]
+    },
+    "334": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "question#0",
+        "tmp%2#0"
+      ]
+    },
+    "335": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "option_a#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0"
+      ]
+    },
+    "338": {
+      "op": "txna ApplicationArgs 3",
+      "defined_out": [
+        "option_a#0",
+        "question#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0"
+      ]
+    },
+    "341": {
+      "op": "dup",
+      "defined_out": [
+        "option_a#0",
+        "question#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)"
+      ]
+    },
+    "342": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "tmp%4#0 (copy)",
+        "0"
+      ]
+    },
+    "343": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%2#0",
+        "option_a#0",
+        "question#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "aggregate%array_length%2#0"
+      ]
+    },
+    "344": {
+      "op": "intc_2 // 2",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "aggregate%array_length%2#0",
+        "2"
+      ]
+    },
+    "345": {
+      "op": "+",
+      "defined_out": [
+        "add%2#0",
+        "option_a#0",
+        "question#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "add%2#0"
+      ]
+    },
+    "346": {
+      "op": "dig 1",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "add%2#0",
+        "tmp%4#0 (copy)"
+      ]
+    },
+    "348": {
+      "op": "len",
+      "defined_out": [
+        "add%2#0",
+        "len%2#0",
+        "option_a#0",
+        "question#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "add%2#0",
+        "len%2#0"
+      ]
+    },
+    "349": {
+      "op": "==",
+      "defined_out": [
+        "eq%2#0",
+        "option_a#0",
+        "question#0",
+        "tmp%4#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0",
+        "eq%2#0"
+      ]
+    },
+    "350": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "tmp%4#0"
+      ]
+    },
+    "351": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0"
+      ]
+    },
+    "354": {
+      "op": "txna ApplicationArgs 4",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0"
+      ]
+    },
+    "357": {
+      "op": "dup",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)"
+      ]
+    },
+    "358": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "tmp%6#0 (copy)",
+        "0"
+      ]
+    },
+    "359": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%3#0",
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "aggregate%array_length%3#0"
+      ]
+    },
+    "360": {
+      "op": "intc_2 // 2",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "aggregate%array_length%3#0",
+        "2"
+      ]
+    },
+    "361": {
+      "op": "+",
+      "defined_out": [
+        "add%3#0",
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "add%3#0"
+      ]
+    },
+    "362": {
+      "op": "dig 1",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "add%3#0",
+        "tmp%6#0 (copy)"
+      ]
+    },
+    "364": {
+      "op": "len",
+      "defined_out": [
+        "add%3#0",
+        "len%3#0",
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "add%3#0",
+        "len%3#0"
+      ]
+    },
+    "365": {
+      "op": "==",
+      "defined_out": [
+        "eq%3#0",
+        "option_a#0",
+        "option_b#0",
+        "question#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0",
+        "eq%3#0"
+      ]
+    },
+    "366": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "tmp%6#0"
+      ]
+    },
+    "367": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0"
+      ]
+    },
+    "370": {
+      "op": "txna ApplicationArgs 5",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0"
+      ]
+    },
+    "373": {
+      "op": "dup",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0",
+        "tmp%8#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "tmp%8#0 (copy)"
+      ]
+    },
+    "374": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "tmp%8#0 (copy)",
+        "0"
+      ]
+    },
+    "375": {
+      "error": "invalid array length header",
+      "op": "extract_uint16 // on error: invalid array length header",
+      "defined_out": [
+        "aggregate%array_length%4#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "aggregate%array_length%4#0"
+      ]
+    },
+    "376": {
+      "op": "intc_2 // 2",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "aggregate%array_length%4#0",
+        "2"
+      ]
+    },
+    "377": {
+      "op": "+",
+      "defined_out": [
+        "add%4#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "add%4#0"
+      ]
+    },
+    "378": {
+      "op": "dig 1",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "add%4#0",
+        "tmp%8#0 (copy)"
+      ]
+    },
+    "380": {
+      "op": "len",
+      "defined_out": [
+        "add%4#0",
+        "len%4#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "add%4#0",
+        "len%4#0"
+      ]
+    },
+    "381": {
+      "op": "==",
+      "defined_out": [
+        "eq%4#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "question#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0",
+        "eq%4#0"
+      ]
+    },
+    "382": {
+      "error": "invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "op": "assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "tmp%8#0"
+      ]
+    },
+    "383": {
+      "op": "extract 2 0",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0"
+      ]
+    },
+    "386": {
+      "op": "txna ApplicationArgs 6",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0"
+      ]
+    },
+    "389": {
+      "op": "dup",
+      "defined_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%10#0",
+        "tmp%10#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0",
+        "tmp%10#0 (copy)"
+      ]
+    },
+    "390": {
+      "op": "len",
+      "defined_out": [
+        "len%5#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0",
+        "len%5#0"
+      ]
+    },
+    "391": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "len%5#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0",
+        "len%5#0",
+        "8"
+      ]
+    },
+    "392": {
+      "op": "==",
+      "defined_out": [
+        "eq%5#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%10#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0",
+        "eq%5#0"
+      ]
+    },
+    "393": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "tmp%10#0"
+      ]
+    },
+    "394": {
+      "op": "btoi",
+      "defined_out": [
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0"
+      ]
+    },
+    "395": {
+      "op": "txna ApplicationArgs 7",
+      "defined_out": [
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0"
+      ]
+    },
+    "398": {
+      "op": "dup",
+      "defined_out": [
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%12#0",
+        "tmp%12#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0",
+        "tmp%12#0 (copy)"
+      ]
+    },
+    "399": {
+      "op": "len",
+      "defined_out": [
+        "len%6#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0",
+        "len%6#0"
+      ]
+    },
+    "400": {
+      "op": "intc_3 // 8",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0",
+        "len%6#0",
+        "8"
+      ]
+    },
+    "401": {
+      "op": "==",
+      "defined_out": [
+        "eq%6#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0",
+        "eq%6#0"
+      ]
+    },
+    "402": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "tmp%12#0"
+      ]
+    },
+    "403": {
+      "op": "btoi",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0"
+      ]
+    },
+    "404": {
+      "op": "txna ApplicationArgs 8",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0"
+      ]
+    },
+    "407": {
+      "op": "dup",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%14#0",
+        "tmp%14#0 (copy)"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0",
+        "tmp%14#0 (copy)"
+      ]
+    },
+    "408": {
+      "op": "len",
+      "defined_out": [
+        "duration_secs#0",
+        "len%7#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0",
+        "len%7#0"
+      ]
+    },
+    "409": {
+      "op": "intc_3 // 8",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0",
+        "len%7#0",
+        "8"
+      ]
+    },
+    "410": {
+      "op": "==",
+      "defined_out": [
+        "duration_secs#0",
+        "eq%7#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0",
+        "eq%7#0"
+      ]
+    },
+    "411": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "tmp%14#0"
+      ]
+    },
+    "412": {
+      "op": "btoi",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "413": {
+      "op": "txn Sender",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%0#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%0#1"
+      ]
+    },
+    "415": {
+      "op": "global CreatorAddress",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%0#1",
+        "tmp%1#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%0#1",
+        "tmp%1#1"
+      ]
+    },
+    "417": {
+      "op": "==",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%2#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%2#1"
+      ]
+    },
+    "418": {
+      "error": "Only creator can create polls",
+      "op": "assert // Only creator can create polls",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "419": {
+      "op": "dig 2",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "num_options#0 (copy)",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "num_options#0 (copy)"
+      ]
+    },
+    "421": {
+      "op": "intc_2 // 2",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "num_options#0 (copy)",
+        "2"
+      ]
+    },
+    "422": {
+      "op": ">=",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%3#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%3#1"
+      ]
+    },
+    "423": {
+      "error": "Need at least 2 options",
+      "op": "assert // Need at least 2 options",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "424": {
+      "op": "dig 2",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "num_options#0 (copy)"
+      ]
+    },
+    "426": {
+      "op": "pushint 4",
+      "defined_out": [
+        "4",
+        "duration_secs#0",
+        "num_options#0",
+        "num_options#0 (copy)",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "num_options#0 (copy)",
+        "4"
+      ]
+    },
+    "428": {
+      "op": "<=",
+      "defined_out": [
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "tmp%4#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%4#1"
+      ]
+    },
+    "429": {
+      "error": "Maximum 4 options allowed",
+      "op": "assert // Maximum 4 options allowed",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "430": {
+      "op": "dig 1",
+      "defined_out": [
+        "duration_secs#0",
+        "duration_secs#0 (copy)",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "duration_secs#0 (copy)"
+      ]
+    },
+    "432": {
+      "error": "Duration must be positive",
+      "op": "assert // Duration must be positive",
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "433": {
+      "op": "bytec 12 // \"question\"",
+      "defined_out": [
+        "\"question\"",
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "question#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "question#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"question\""
+      ]
+    },
+    "435": {
+      "op": "uncover 8",
+      "stack_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"question\"",
+        "question#0"
+      ]
+    },
+    "437": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "438": {
+      "op": "bytec 13 // \"option_a\"",
+      "defined_out": [
+        "\"option_a\"",
+        "duration_secs#0",
+        "num_options#0",
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "option_a#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_a\""
+      ]
+    },
+    "440": {
+      "op": "uncover 7",
+      "stack_out": [
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_a\"",
+        "option_a#0"
+      ]
+    },
+    "442": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "443": {
+      "op": "bytec 14 // \"option_b\"",
+      "defined_out": [
+        "\"option_b\"",
+        "duration_secs#0",
+        "num_options#0",
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "option_b#0",
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_b\""
+      ]
+    },
+    "445": {
+      "op": "uncover 6",
+      "stack_out": [
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_b\"",
+        "option_b#0"
+      ]
+    },
+    "447": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "448": {
+      "op": "bytec 15 // \"option_c\"",
+      "defined_out": [
+        "\"option_c\"",
+        "duration_secs#0",
+        "num_options#0",
+        "option_c#0",
+        "option_d#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "option_c#0",
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_c\""
+      ]
+    },
+    "450": {
+      "op": "uncover 5",
+      "stack_out": [
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_c\"",
+        "option_c#0"
+      ]
+    },
+    "452": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "453": {
+      "op": "bytec 16 // \"option_d\"",
+      "defined_out": [
+        "\"option_d\"",
+        "duration_secs#0",
+        "num_options#0",
+        "option_d#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "option_d#0",
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_d\""
+      ]
+    },
+    "455": {
+      "op": "uncover 4",
+      "stack_out": [
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"option_d\"",
+        "option_d#0"
+      ]
+    },
+    "457": {
+      "op": "app_global_put",
+      "stack_out": [
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "458": {
+      "op": "bytec 8 // \"num_options\"",
+      "defined_out": [
+        "\"num_options\"",
+        "duration_secs#0",
+        "num_options#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "num_options#0",
+        "duration_secs#0",
+        "token_id#0",
+        "\"num_options\""
+      ]
+    },
+    "460": {
+      "op": "uncover 3",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"num_options\"",
+        "num_options#0"
+      ]
+    },
+    "462": {
+      "op": "app_global_put",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "463": {
+      "op": "bytec_1 // \"votes_a\"",
+      "defined_out": [
+        "\"votes_a\"",
+        "duration_secs#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_a\""
+      ]
+    },
+    "464": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_a\"",
+        "0"
+      ]
+    },
+    "465": {
+      "op": "app_global_put",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "466": {
+      "op": "bytec_2 // \"votes_b\"",
+      "defined_out": [
+        "\"votes_b\"",
+        "duration_secs#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_b\""
+      ]
+    },
+    "467": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_b\"",
+        "0"
+      ]
+    },
+    "468": {
+      "op": "app_global_put",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "469": {
+      "op": "bytec_3 // \"votes_c\"",
+      "defined_out": [
+        "\"votes_c\"",
+        "duration_secs#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_c\""
+      ]
+    },
+    "470": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_c\"",
+        "0"
+      ]
+    },
+    "471": {
+      "op": "app_global_put",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "472": {
+      "op": "bytec 4 // \"votes_d\"",
+      "defined_out": [
+        "\"votes_d\"",
+        "duration_secs#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_d\""
+      ]
+    },
+    "474": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "\"votes_d\"",
+        "0"
+      ]
+    },
+    "475": {
+      "op": "app_global_put",
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0"
+      ]
+    },
+    "476": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "duration_secs#0",
+        "tmp%6#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "duration_secs#0",
+        "token_id#0",
+        "tmp%6#1"
+      ]
+    },
+    "478": {
+      "op": "uncover 2",
+      "stack_out": [
+        "token_id#0",
+        "tmp%6#1",
+        "duration_secs#0"
+      ]
+    },
+    "480": {
+      "op": "+",
+      "defined_out": [
+        "tmp%7#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "token_id#0",
+        "tmp%7#1"
+      ]
+    },
+    "481": {
+      "op": "bytec 5 // \"end_time\"",
+      "defined_out": [
+        "\"end_time\"",
+        "tmp%7#1",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "token_id#0",
+        "tmp%7#1",
+        "\"end_time\""
+      ]
+    },
+    "483": {
+      "op": "swap",
+      "stack_out": [
+        "token_id#0",
+        "\"end_time\"",
+        "tmp%7#1"
+      ]
+    },
+    "484": {
+      "op": "app_global_put",
+      "stack_out": [
+        "token_id#0"
+      ]
+    },
+    "485": {
+      "op": "bytec 17 // \"creator\"",
+      "defined_out": [
+        "\"creator\"",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "token_id#0",
+        "\"creator\""
+      ]
+    },
+    "487": {
+      "op": "global CreatorAddress",
+      "defined_out": [
+        "\"creator\"",
+        "reinterpret_Encoded(uint8[32])%0#0",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "token_id#0",
+        "\"creator\"",
+        "reinterpret_Encoded(uint8[32])%0#0"
+      ]
+    },
+    "489": {
+      "op": "app_global_put",
+      "stack_out": [
+        "token_id#0"
+      ]
+    },
+    "490": {
+      "op": "bytec 6 // \"token_id\"",
+      "defined_out": [
+        "\"token_id\"",
+        "token_id#0"
+      ],
+      "stack_out": [
+        "token_id#0",
+        "\"token_id\""
+      ]
+    },
+    "492": {
+      "op": "swap",
+      "stack_out": [
+        "\"token_id\"",
+        "token_id#0"
+      ]
+    },
+    "493": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "494": {
+      "op": "bytec 7 // \"total_votes\"",
+      "defined_out": [
+        "\"total_votes\""
+      ],
+      "stack_out": [
+        "\"total_votes\""
+      ]
+    },
+    "496": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "\"total_votes\"",
+        "0"
+      ]
+    },
+    "497": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "498": {
+      "op": "bytec 9 // \"poll_active\"",
+      "defined_out": [
+        "\"poll_active\""
+      ],
+      "stack_out": [
+        "\"poll_active\""
+      ]
+    },
+    "500": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "\"poll_active\"",
+        "1"
+      ],
+      "stack_out": [
+        "\"poll_active\"",
+        "1"
+      ]
+    },
+    "501": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "502": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "0"
+      ]
+    },
+    "503": {
+      "op": "bytec 5 // \"end_time\"",
+      "stack_out": [
+        "0",
+        "\"end_time\""
+      ]
+    },
+    "505": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "506": {
+      "error": "check self.end_time exists",
+      "op": "assert // check self.end_time exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "507": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "508": {
+      "op": "bytec 11 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "510": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "511": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "tmp%18#0"
+      ]
+    },
+    "512": {
+      "op": "log",
+      "stack_out": []
+    },
+    "513": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "1"
+      ]
+    },
+    "514": {
+      "op": "return",
+      "stack_out": []
+    },
+    "515": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.vote[routing]",
+      "params": {},
+      "block": "vote",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "518": {
+      "op": "dup",
+      "defined_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "tmp%0#0 (copy)"
+      ]
+    },
+    "519": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0"
+      ]
+    },
+    "520": {
+      "op": "intc_3 // 8",
+      "defined_out": [
+        "8",
+        "len%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "len%0#0",
+        "8"
+      ]
+    },
+    "521": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "tmp%0#0"
+      ],
+      "stack_out": [
+        "tmp%0#0",
+        "eq%0#0"
+      ]
+    },
+    "522": {
+      "error": "invalid number of bytes for arc4.uint64",
+      "op": "assert // invalid number of bytes for arc4.uint64",
+      "stack_out": [
+        "tmp%0#0"
+      ]
+    },
+    "523": {
+      "op": "btoi",
+      "defined_out": [
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "524": {
+      "op": "dup",
+      "defined_out": [
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "525": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "0"
+      ]
+    },
+    "526": {
+      "op": "bytec 9 // \"poll_active\"",
+      "defined_out": [
+        "\"poll_active\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "0",
+        "\"poll_active\""
+      ]
+    },
+    "528": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "529": {
+      "error": "check self.poll_active exists",
+      "op": "assert // check self.poll_active exists",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "530": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%0#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "maybe_value%0#0",
+        "1"
+      ]
+    },
+    "531": {
+      "op": "==",
+      "defined_out": [
+        "option#0",
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%0#1"
+      ]
+    },
+    "532": {
+      "error": "No active poll",
+      "op": "assert // No active poll",
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "533": {
+      "op": "global LatestTimestamp",
+      "defined_out": [
+        "option#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%1#1"
+      ]
+    },
+    "535": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%1#1",
+        "0"
+      ]
+    },
+    "536": {
+      "op": "bytec 5 // \"end_time\"",
+      "defined_out": [
+        "\"end_time\"",
+        "0",
+        "option#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%1#1",
+        "0",
+        "\"end_time\""
+      ]
+    },
+    "538": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%1#0",
+        "maybe_value%1#0",
+        "option#0",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%1#1",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "539": {
+      "error": "check self.end_time exists",
+      "op": "assert // check self.end_time exists",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%1#1",
+        "maybe_value%1#0"
+      ]
+    },
+    "540": {
+      "op": "<",
+      "defined_out": [
+        "option#0",
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%2#1"
+      ]
+    },
+    "541": {
+      "error": "Poll has ended",
+      "op": "assert // Poll has ended",
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "542": {
+      "op": "dup",
+      "defined_out": [
+        "option#0",
+        "option#0 (copy)"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "option#0 (copy)"
+      ]
+    },
+    "543": {
+      "error": "Option must be 1-4",
+      "op": "assert // Option must be 1-4",
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "544": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "0"
+      ]
+    },
+    "545": {
+      "op": "bytec 8 // \"num_options\"",
+      "defined_out": [
+        "\"num_options\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "0",
+        "\"num_options\""
+      ]
+    },
+    "547": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%2#0",
+        "maybe_value%2#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "548": {
+      "error": "check self.num_options exists",
+      "op": "assert // check self.num_options exists",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "549": {
+      "op": "<=",
+      "defined_out": [
+        "option#0",
+        "tmp%4#1"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%4#1"
+      ]
+    },
+    "550": {
+      "error": "Invalid option number",
+      "op": "assert // Invalid option number",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "551": {
+      "op": "txn Sender",
+      "defined_out": [
+        "option#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%5#0"
+      ]
+    },
+    "553": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "tmp%5#0",
+        "0"
+      ]
+    },
+    "554": {
+      "op": "bytec 10 // \"hv\"",
+      "defined_out": [
+        "\"hv\"",
+        "0",
+        "option#0",
+        "tmp%5#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%5#0",
+        "0",
+        "\"hv\""
+      ]
+    },
+    "556": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "current_vote#0",
+        "maybe_exists%3#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "current_vote#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "557": {
+      "error": "check self.has_voted exists for account",
+      "op": "assert // check self.has_voted exists for account",
+      "stack_out": [
+        "option#0",
+        "current_vote#0"
+      ]
+    },
+    "558": {
+      "op": "!",
+      "defined_out": [
+        "option#0",
+        "tmp%6#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%6#0"
+      ]
+    },
+    "559": {
+      "error": "Already voted",
+      "op": "assert // Already voted",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "560": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "561": {
+      "op": "bytec 6 // \"token_id\"",
+      "defined_out": [
+        "\"token_id\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"token_id\""
+      ]
+    },
+    "563": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%4#0",
+        "maybe_value%4#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "564": {
+      "error": "check self.token_id exists",
+      "op": "assert // check self.token_id exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "565": {
+      "op": "bz vote_after_if_else@3",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "568": {
+      "op": "txn Sender",
+      "defined_out": [
+        "option#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%8#0"
+      ]
+    },
+    "570": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "option#0",
+        "tmp%8#0",
+        "0"
+      ]
+    },
+    "571": {
+      "op": "bytec 6 // \"token_id\"",
+      "stack_out": [
+        "option#0",
+        "tmp%8#0",
+        "0",
+        "\"token_id\""
+      ]
+    },
+    "573": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%5#0",
+        "maybe_value%5#0",
+        "option#0",
+        "tmp%8#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%8#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "574": {
+      "error": "check self.token_id exists",
+      "op": "assert // check self.token_id exists",
+      "stack_out": [
+        "option#0",
+        "tmp%8#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "575": {
+      "op": "asset_holding_get AssetBalance",
+      "defined_out": [
+        "asset_balance#0",
+        "asset_exists#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "asset_balance#0",
+        "asset_exists#0"
+      ]
+    },
+    "577": {
+      "error": "Must hold campus token to vote",
+      "op": "assert // Must hold campus token to vote",
+      "stack_out": [
+        "option#0",
+        "asset_balance#0"
+      ]
+    },
+    "578": {
+      "error": "Insufficient campus token balance",
+      "op": "assert // Insufficient campus token balance",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "579": {
+      "block": "vote_after_if_else@3",
+      "stack_in": [
+        "option#0"
+      ],
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%12#0"
+      ]
+    },
+    "581": {
+      "op": "bytec 10 // \"hv\"",
+      "defined_out": [
+        "\"hv\"",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%12#0",
+        "\"hv\""
+      ]
+    },
+    "583": {
+      "op": "dig 2",
+      "defined_out": [
+        "\"hv\"",
+        "option#0",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%12#0",
+        "\"hv\"",
+        "option#0"
+      ]
+    },
+    "585": {
+      "op": "dup",
+      "defined_out": [
+        "\"hv\"",
+        "option#0",
+        "option#0 (copy)",
+        "tmp%12#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%12#0",
+        "\"hv\"",
+        "option#0 (copy)",
+        "option#0 (copy)"
+      ]
+    },
+    "586": {
+      "op": "cover 3",
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "tmp%12#0",
+        "\"hv\"",
+        "option#0 (copy)"
+      ]
+    },
+    "588": {
+      "op": "app_local_put",
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "589": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "1"
+      ]
+    },
+    "590": {
+      "op": "==",
+      "defined_out": [
+        "option#0",
+        "tmp%13#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%13#0"
+      ]
+    },
+    "591": {
+      "op": "bz vote_else_body@5",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "594": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "595": {
+      "op": "bytec_1 // \"votes_a\"",
+      "defined_out": [
+        "\"votes_a\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"votes_a\""
+      ]
+    },
+    "596": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%6#0",
+        "maybe_value%6#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "597": {
+      "error": "check self.votes_a exists",
+      "op": "assert // check self.votes_a exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "598": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "option#0",
+        "maybe_value%6#0",
+        "1"
+      ]
+    },
+    "599": {
+      "op": "+",
+      "defined_out": [
+        "option#0",
+        "tmp%14#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%14#0"
+      ]
+    },
+    "600": {
+      "op": "bytec_1 // \"votes_a\"",
+      "stack_out": [
+        "option#0",
+        "tmp%14#0",
+        "\"votes_a\""
+      ]
+    },
+    "601": {
+      "op": "swap",
+      "stack_out": [
+        "option#0",
+        "\"votes_a\"",
+        "tmp%14#0"
+      ]
+    },
+    "602": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "603": {
+      "block": "vote_after_if_else@12",
+      "stack_in": [
+        "option#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "604": {
+      "op": "bytec 7 // \"total_votes\"",
+      "defined_out": [
+        "\"total_votes\"",
+        "0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"total_votes\""
+      ]
+    },
+    "606": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%10#0",
+        "maybe_value%10#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%10#0",
+        "maybe_exists%10#0"
+      ]
+    },
+    "607": {
+      "error": "check self.total_votes exists",
+      "op": "assert // check self.total_votes exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%10#0"
+      ]
+    },
+    "608": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%10#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%10#0",
+        "1"
+      ]
+    },
+    "609": {
+      "op": "+",
+      "defined_out": [
+        "tmp%20#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%20#0"
+      ]
+    },
+    "610": {
+      "op": "bytec 7 // \"total_votes\"",
+      "stack_out": [
+        "option#0",
+        "tmp%20#0",
+        "\"total_votes\""
+      ]
+    },
+    "612": {
+      "op": "swap",
+      "stack_out": [
+        "option#0",
+        "\"total_votes\"",
+        "tmp%20#0"
+      ]
+    },
+    "613": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "614": {
+      "op": "pushbytes 0x151f7c75001a566f7465207265636f72646564207375636365737366756c6c79",
+      "defined_out": [
+        "0x151f7c75001a566f7465207265636f72646564207375636365737366756c6c79"
+      ],
+      "stack_out": [
+        "option#0",
+        "0x151f7c75001a566f7465207265636f72646564207375636365737366756c6c79"
+      ]
+    },
+    "648": {
+      "op": "log",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "649": {
+      "op": "intc_1 // 1",
+      "stack_out": [
+        "option#0",
+        "1"
+      ]
+    },
+    "650": {
+      "op": "return",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "651": {
+      "block": "vote_else_body@5",
+      "stack_in": [
+        "option#0"
+      ],
+      "op": "dup",
+      "defined_out": [
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "652": {
+      "op": "intc_2 // 2",
+      "defined_out": [
+        "2",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "2"
+      ]
+    },
+    "653": {
+      "op": "==",
+      "defined_out": [
+        "option#0",
+        "tmp%15#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%15#0"
+      ]
+    },
+    "654": {
+      "op": "bz vote_else_body@7",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "657": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "658": {
+      "op": "bytec_2 // \"votes_b\"",
+      "defined_out": [
+        "\"votes_b\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"votes_b\""
+      ]
+    },
+    "659": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%7#0",
+        "maybe_value%7#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%7#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "660": {
+      "error": "check self.votes_b exists",
+      "op": "assert // check self.votes_b exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%7#0"
+      ]
+    },
+    "661": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%7#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%7#0",
+        "1"
+      ]
+    },
+    "662": {
+      "op": "+",
+      "defined_out": [
+        "option#0",
+        "tmp%16#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%16#0"
+      ]
+    },
+    "663": {
+      "op": "bytec_2 // \"votes_b\"",
+      "stack_out": [
+        "option#0",
+        "tmp%16#0",
+        "\"votes_b\""
+      ]
+    },
+    "664": {
+      "op": "swap",
+      "stack_out": [
+        "option#0",
+        "\"votes_b\"",
+        "tmp%16#0"
+      ]
+    },
+    "665": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "666": {
+      "op": "b vote_after_if_else@12"
+    },
+    "669": {
+      "block": "vote_else_body@7",
+      "stack_in": [
+        "option#0"
+      ],
+      "op": "dup",
+      "defined_out": [
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0"
+      ]
+    },
+    "670": {
+      "op": "pushint 3",
+      "defined_out": [
+        "3",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "option#0",
+        "3"
+      ]
+    },
+    "672": {
+      "op": "==",
+      "defined_out": [
+        "option#0",
+        "tmp%17#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%17#0"
+      ]
+    },
+    "673": {
+      "op": "bz vote_else_body@9",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "676": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "677": {
+      "op": "bytec_3 // \"votes_c\"",
+      "defined_out": [
+        "\"votes_c\"",
+        "0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"votes_c\""
+      ]
+    },
+    "678": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%8#0",
+        "maybe_value%8#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%8#0",
+        "maybe_exists%8#0"
+      ]
+    },
+    "679": {
+      "error": "check self.votes_c exists",
+      "op": "assert // check self.votes_c exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%8#0"
+      ]
+    },
+    "680": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%8#0",
+        "option#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%8#0",
+        "1"
+      ]
+    },
+    "681": {
+      "op": "+",
+      "defined_out": [
+        "option#0",
+        "tmp%18#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%18#0"
+      ]
+    },
+    "682": {
+      "op": "bytec_3 // \"votes_c\"",
+      "stack_out": [
+        "option#0",
+        "tmp%18#0",
+        "\"votes_c\""
+      ]
+    },
+    "683": {
+      "op": "swap",
+      "stack_out": [
+        "option#0",
+        "\"votes_c\"",
+        "tmp%18#0"
+      ]
+    },
+    "684": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "685": {
+      "op": "b vote_after_if_else@12"
+    },
+    "688": {
+      "block": "vote_else_body@9",
+      "stack_in": [
+        "option#0"
+      ],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0"
+      ]
+    },
+    "689": {
+      "op": "bytec 4 // \"votes_d\"",
+      "defined_out": [
+        "\"votes_d\"",
+        "0"
+      ],
+      "stack_out": [
+        "option#0",
+        "0",
+        "\"votes_d\""
+      ]
+    },
+    "691": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%9#0",
+        "maybe_value%9#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%9#0",
+        "maybe_exists%9#0"
+      ]
+    },
+    "692": {
+      "error": "check self.votes_d exists",
+      "op": "assert // check self.votes_d exists",
+      "stack_out": [
+        "option#0",
+        "maybe_value%9#0"
+      ]
+    },
+    "693": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1",
+        "maybe_value%9#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "maybe_value%9#0",
+        "1"
+      ]
+    },
+    "694": {
+      "op": "+",
+      "defined_out": [
+        "tmp%19#0"
+      ],
+      "stack_out": [
+        "option#0",
+        "tmp%19#0"
+      ]
+    },
+    "695": {
+      "op": "bytec 4 // \"votes_d\"",
+      "stack_out": [
+        "option#0",
+        "tmp%19#0",
+        "\"votes_d\""
+      ]
+    },
+    "697": {
+      "op": "swap",
+      "stack_out": [
+        "option#0",
+        "\"votes_d\"",
+        "tmp%19#0"
+      ]
+    },
+    "698": {
+      "op": "app_global_put",
+      "stack_out": [
+        "option#0"
+      ]
+    },
+    "699": {
+      "op": "b vote_after_if_else@12"
+    },
+    "702": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_results[routing]",
+      "params": {},
+      "block": "get_results",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "703": {
+      "op": "bytec_1 // \"votes_a\"",
+      "defined_out": [
+        "\"votes_a\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"votes_a\""
+      ]
+    },
+    "704": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "705": {
+      "error": "check self.votes_a exists",
+      "op": "assert // check self.votes_a exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "706": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "707": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0"
+      ]
+    },
+    "708": {
+      "op": "bytec_2 // \"votes_b\"",
+      "defined_out": [
+        "\"votes_b\"",
+        "0",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0",
+        "\"votes_b\""
+      ]
+    },
+    "709": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "710": {
+      "error": "check self.votes_b exists",
+      "op": "assert // check self.votes_b exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "711": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "712": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "0"
+      ]
+    },
+    "713": {
+      "op": "bytec_3 // \"votes_c\"",
+      "defined_out": [
+        "\"votes_c\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "0",
+        "\"votes_c\""
+      ]
+    },
+    "714": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "715": {
+      "error": "check self.votes_c exists",
+      "op": "assert // check self.votes_c exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "716": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "717": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0"
+      ]
+    },
+    "718": {
+      "op": "bytec 4 // \"votes_d\"",
+      "defined_out": [
+        "\"votes_d\"",
+        "0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0",
+        "\"votes_d\""
+      ]
+    },
+    "720": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "721": {
+      "error": "check self.votes_d exists",
+      "op": "assert // check self.votes_d exists",
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "722": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "723": {
+      "op": "uncover 3",
+      "stack_out": [
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "725": {
+      "op": "uncover 3",
+      "stack_out": [
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "727": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "728": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "730": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "731": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "732": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%head%3#0"
+      ],
+      "stack_out": [
+        "aggregate%head%3#0"
+      ]
+    },
+    "733": {
+      "op": "bytec 11 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%head%3#0"
+      ],
+      "stack_out": [
+        "aggregate%head%3#0",
+        "0x151f7c75"
+      ]
+    },
+    "735": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%head%3#0"
+      ]
+    },
+    "736": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "737": {
+      "op": "log",
+      "stack_out": []
+    },
+    "738": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "739": {
+      "op": "return",
+      "stack_out": []
+    },
+    "740": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_poll_info[routing]",
+      "params": {},
+      "block": "get_poll_info",
+      "stack_in": [],
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0"
+      ],
+      "stack_out": [
+        "0"
+      ]
+    },
+    "741": {
+      "op": "bytec 12 // \"question\"",
+      "defined_out": [
+        "\"question\"",
+        "0"
+      ],
+      "stack_out": [
+        "0",
+        "\"question\""
+      ]
+    },
+    "743": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "744": {
+      "error": "check self.question exists",
+      "op": "assert // check self.question exists",
+      "stack_out": [
+        "maybe_value%0#0"
+      ]
+    },
+    "745": {
+      "op": "dup",
+      "defined_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_value%0#0 (copy)"
+      ]
+    },
+    "746": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%length%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%length%0#0"
+      ]
+    },
+    "747": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%as_bytes%0#0"
+      ]
+    },
+    "748": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%length_uint16%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "aggregate%length_uint16%0#0"
+      ]
+    },
+    "751": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%length_uint16%0#0",
+        "maybe_value%0#0"
+      ]
+    },
+    "752": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "753": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "0"
+      ]
+    },
+    "754": {
+      "op": "bytec 13 // \"option_a\"",
+      "defined_out": [
+        "\"option_a\"",
+        "0",
+        "aggregate%encoded_value%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "0",
+        "\"option_a\""
+      ]
+    },
+    "756": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_exists%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_exists%1#0"
+      ]
+    },
+    "757": {
+      "error": "check self.option_a exists",
+      "op": "assert // check self.option_a exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "758": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_value%1#0 (copy)"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "maybe_value%1#0 (copy)"
+      ]
+    },
+    "759": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%length%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "aggregate%length%1#0"
+      ]
+    },
+    "760": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%1#0",
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "aggregate%as_bytes%1#0"
+      ]
+    },
+    "761": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%length_uint16%1#0",
+        "maybe_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "maybe_value%1#0",
+        "aggregate%length_uint16%1#0"
+      ]
+    },
+    "764": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%length_uint16%1#0",
+        "maybe_value%1#0"
+      ]
+    },
+    "765": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0"
+      ]
+    },
+    "766": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "0"
+      ]
+    },
+    "767": {
+      "op": "bytec 14 // \"option_b\"",
+      "defined_out": [
+        "\"option_b\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "0",
+        "\"option_b\""
+      ]
+    },
+    "769": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_exists%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_exists%2#0"
+      ]
+    },
+    "770": {
+      "error": "check self.option_b exists",
+      "op": "assert // check self.option_b exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "771": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%2#0 (copy)"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "maybe_value%2#0 (copy)"
+      ]
+    },
+    "772": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%length%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "aggregate%length%2#0"
+      ]
+    },
+    "773": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "aggregate%as_bytes%2#0"
+      ]
+    },
+    "774": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%length_uint16%2#0",
+        "maybe_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "maybe_value%2#0",
+        "aggregate%length_uint16%2#0"
+      ]
+    },
+    "777": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%length_uint16%2#0",
+        "maybe_value%2#0"
+      ]
+    },
+    "778": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0"
+      ]
+    },
+    "779": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "0"
+      ]
+    },
+    "780": {
+      "op": "bytec 15 // \"option_c\"",
+      "defined_out": [
+        "\"option_c\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "0",
+        "\"option_c\""
+      ]
+    },
+    "782": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_exists%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "maybe_exists%3#0"
+      ]
+    },
+    "783": {
+      "error": "check self.option_c exists",
+      "op": "assert // check self.option_c exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "784": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%3#0 (copy)"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "maybe_value%3#0 (copy)"
+      ]
+    },
+    "785": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%length%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%length%3#0"
+      ]
+    },
+    "786": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%3#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%as_bytes%3#0"
+      ]
+    },
+    "787": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%length_uint16%3#0",
+        "maybe_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "maybe_value%3#0",
+        "aggregate%length_uint16%3#0"
+      ]
+    },
+    "790": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%length_uint16%3#0",
+        "maybe_value%3#0"
+      ]
+    },
+    "791": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0"
+      ]
+    },
+    "792": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "0"
+      ]
+    },
+    "793": {
+      "op": "bytec 16 // \"option_d\"",
+      "defined_out": [
+        "\"option_d\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "0",
+        "\"option_d\""
+      ]
+    },
+    "795": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_exists%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "maybe_exists%4#0"
+      ]
+    },
+    "796": {
+      "error": "check self.option_d exists",
+      "op": "assert // check self.option_d exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "797": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "maybe_value%4#0 (copy)"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "maybe_value%4#0 (copy)"
+      ]
+    },
+    "798": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%length%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "aggregate%length%4#0"
+      ]
+    },
+    "799": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%4#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "aggregate%as_bytes%4#0"
+      ]
+    },
+    "800": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%length_uint16%4#0",
+        "maybe_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "maybe_value%4#0",
+        "aggregate%length_uint16%4#0"
+      ]
+    },
+    "803": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%length_uint16%4#0",
+        "maybe_value%4#0"
+      ]
+    },
+    "804": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ]
+    },
+    "805": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "0"
+      ]
+    },
+    "806": {
+      "op": "bytec 8 // \"num_options\"",
+      "defined_out": [
+        "\"num_options\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "0",
+        "\"num_options\""
+      ]
+    },
+    "808": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "maybe_exists%5#0",
+        "maybe_value%5#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "maybe_value%5#0",
+        "maybe_exists%5#0"
+      ]
+    },
+    "809": {
+      "error": "check self.num_options exists",
+      "op": "assert // check self.num_options exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "maybe_value%5#0"
+      ]
+    },
+    "810": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "811": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "0"
+      ]
+    },
+    "812": {
+      "op": "bytec 5 // \"end_time\"",
+      "defined_out": [
+        "\"end_time\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "0",
+        "\"end_time\""
+      ]
+    },
+    "814": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_exists%6#0",
+        "maybe_value%6#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%6#0",
+        "maybe_exists%6#0"
+      ]
+    },
+    "815": {
+      "error": "check self.end_time exists",
+      "op": "assert // check self.end_time exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "maybe_value%6#0"
+      ]
+    },
+    "816": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "817": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "0"
+      ]
+    },
+    "818": {
+      "op": "bytec 6 // \"token_id\"",
+      "defined_out": [
+        "\"token_id\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "0",
+        "\"token_id\""
+      ]
+    },
+    "820": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_exists%7#0",
+        "maybe_value%7#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%7#0",
+        "maybe_exists%7#0"
+      ]
+    },
+    "821": {
+      "error": "check self.token_id exists",
+      "op": "assert // check self.token_id exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "maybe_value%7#0"
+      ]
+    },
+    "822": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "823": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0"
+      ]
+    },
+    "824": {
+      "op": "bytec 7 // \"total_votes\"",
+      "defined_out": [
+        "\"total_votes\"",
+        "0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "0",
+        "\"total_votes\""
+      ]
+    },
+    "826": {
+      "op": "app_global_get_ex",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_exists%8#0",
+        "maybe_value%8#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%8#0",
+        "maybe_exists%8#0"
+      ]
+    },
+    "827": {
+      "error": "check self.total_votes exists",
+      "op": "assert // check self.total_votes exists",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "maybe_value%8#0"
+      ]
+    },
+    "828": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "829": {
+      "op": "dig 8",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%0#0 (copy)",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%encoded_value%0#0 (copy)"
+      ]
+    },
+    "831": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%data_length%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%data_length%0#0"
+      ]
+    },
+    "832": {
+      "op": "pushint 42",
+      "defined_out": [
+        "42",
+        "aggregate%data_length%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%data_length%0#0",
+        "42"
+      ]
+    },
+    "834": {
+      "op": "+",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0"
+      ]
+    },
+    "835": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%current_tail_offset%0#0 (copy)",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%current_tail_offset%0#0 (copy)"
+      ]
+    },
+    "836": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%6#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%as_bytes%6#0"
+      ]
+    },
+    "837": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%offset_as_uint16%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%offset_as_uint16%1#0"
+      ]
+    },
+    "840": {
+      "op": "pushbytes 0x002a",
+      "defined_out": [
+        "0x002a",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%offset_as_uint16%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%offset_as_uint16%1#0",
+        "0x002a"
+      ]
+    },
+    "844": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "0x002a",
+        "aggregate%offset_as_uint16%1#0"
+      ]
+    },
+    "845": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "846": {
+      "op": "dig 9",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%1#0 (copy)",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%head%1#0",
+        "aggregate%encoded_value%1#0 (copy)"
+      ]
+    },
+    "848": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%data_length%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%0#0",
+        "aggregate%head%1#0",
+        "aggregate%data_length%1#0"
+      ]
+    },
+    "849": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%data_length%1#0",
+        "aggregate%current_tail_offset%0#0"
+      ]
+    },
+    "851": {
+      "op": "+",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%current_tail_offset%1#0"
+      ]
+    },
+    "852": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%current_tail_offset%1#0 (copy)",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%current_tail_offset%1#0 (copy)"
+      ]
+    },
+    "853": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%7#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%as_bytes%7#0"
+      ]
+    },
+    "854": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%1#0",
+        "aggregate%offset_as_uint16%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%1#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%offset_as_uint16%2#0"
+      ]
+    },
+    "857": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%offset_as_uint16%2#0",
+        "aggregate%head%1#0"
+      ]
+    },
+    "859": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%head%1#0",
+        "aggregate%offset_as_uint16%2#0"
+      ]
+    },
+    "860": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "861": {
+      "op": "dig 8",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%2#0 (copy)",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%head%2#0",
+        "aggregate%encoded_value%2#0 (copy)"
+      ]
+    },
+    "863": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%data_length%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%1#0",
+        "aggregate%head%2#0",
+        "aggregate%data_length%2#0"
+      ]
+    },
+    "864": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0",
+        "aggregate%data_length%2#0",
+        "aggregate%current_tail_offset%1#0"
+      ]
+    },
+    "866": {
+      "op": "+",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0",
+        "aggregate%current_tail_offset%2#0"
+      ]
+    },
+    "867": {
+      "op": "dup",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%current_tail_offset%2#0 (copy)",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%current_tail_offset%2#0 (copy)"
+      ]
+    },
+    "868": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%8#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%as_bytes%8#0"
+      ]
+    },
+    "869": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%2#0",
+        "aggregate%offset_as_uint16%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%2#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%offset_as_uint16%3#0"
+      ]
+    },
+    "872": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%offset_as_uint16%3#0",
+        "aggregate%head%2#0"
+      ]
+    },
+    "874": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%head%2#0",
+        "aggregate%offset_as_uint16%3#0"
+      ]
+    },
+    "875": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%head%3#0"
+      ]
+    },
+    "876": {
+      "op": "dig 7",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%3#0 (copy)",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%head%3#0",
+        "aggregate%encoded_value%3#0 (copy)"
+      ]
+    },
+    "878": {
+      "op": "len",
+      "defined_out": [
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%data_length%3#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%current_tail_offset%2#0",
+        "aggregate%head%3#0",
+        "aggregate%data_length%3#0"
+      ]
+    },
+    "879": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%3#0",
+        "aggregate%data_length%3#0",
+        "aggregate%current_tail_offset%2#0"
+      ]
+    },
+    "881": {
+      "op": "+",
+      "defined_out": [
+        "aggregate%current_tail_offset%3#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%3#0",
+        "aggregate%current_tail_offset%3#0"
+      ]
+    },
+    "882": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%as_bytes%9#0",
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%3#0",
+        "aggregate%as_bytes%9#0"
+      ]
+    },
+    "883": {
+      "op": "extract 6 2",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%3#0",
+        "aggregate%offset_as_uint16%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%3#0",
+        "aggregate%offset_as_uint16%4#0"
+      ]
+    },
+    "886": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%0#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%4#0"
+      ]
+    },
+    "887": {
+      "op": "uncover 4",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%4#0",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "889": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%5#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%1#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%5#0"
+      ]
+    },
+    "890": {
+      "op": "uncover 3",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%5#0",
+        "aggregate%val_as_bytes%1#0"
+      ]
+    },
+    "892": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%6#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%2#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%6#0"
+      ]
+    },
+    "893": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%6#0",
+        "aggregate%val_as_bytes%2#0"
+      ]
+    },
+    "895": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%7#0",
+        "aggregate%val_as_bytes%3#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%val_as_bytes%3#0",
+        "aggregate%head%7#0"
+      ]
+    },
+    "896": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%7#0",
+        "aggregate%val_as_bytes%3#0"
+      ]
+    },
+    "897": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%8#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%8#0"
+      ]
+    },
+    "898": {
+      "op": "uncover 5",
+      "stack_out": [
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%head%8#0",
+        "aggregate%encoded_value%0#0"
+      ]
+    },
+    "900": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%concat%0#0",
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%0#0"
+      ]
+    },
+    "901": {
+      "op": "uncover 4",
+      "stack_out": [
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%0#0",
+        "aggregate%encoded_value%1#0"
+      ]
+    },
+    "903": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%concat%1#0",
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%1#0"
+      ]
+    },
+    "904": {
+      "op": "uncover 3",
+      "stack_out": [
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%1#0",
+        "aggregate%encoded_value%2#0"
+      ]
+    },
+    "906": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%concat%2#0",
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%3#0",
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%2#0"
+      ]
+    },
+    "907": {
+      "op": "uncover 2",
+      "stack_out": [
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%2#0",
+        "aggregate%encoded_value%3#0"
+      ]
+    },
+    "909": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%concat%3#0",
+        "aggregate%encoded_value%4#0"
+      ],
+      "stack_out": [
+        "aggregate%encoded_value%4#0",
+        "aggregate%concat%3#0"
+      ]
+    },
+    "910": {
+      "op": "swap",
+      "stack_out": [
+        "aggregate%concat%3#0",
+        "aggregate%encoded_value%4#0"
+      ]
+    },
+    "911": {
+      "op": "concat",
+      "defined_out": [
+        "aggregate%concat%4#0"
+      ],
+      "stack_out": [
+        "aggregate%concat%4#0"
+      ]
+    },
+    "912": {
+      "op": "bytec 11 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%concat%4#0"
+      ],
+      "stack_out": [
+        "aggregate%concat%4#0",
+        "0x151f7c75"
+      ]
+    },
+    "914": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%concat%4#0"
+      ]
+    },
+    "915": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%1#0"
+      ],
+      "stack_out": [
+        "tmp%1#0"
+      ]
+    },
+    "916": {
+      "op": "log",
+      "stack_out": []
+    },
+    "917": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "918": {
+      "op": "return",
+      "stack_out": []
+    },
+    "919": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_voter_status[routing]",
+      "params": {},
+      "block": "get_voter_status",
+      "stack_in": [],
+      "op": "txna ApplicationArgs 1",
+      "defined_out": [
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0"
+      ]
+    },
+    "922": {
+      "op": "dup",
+      "defined_out": [
+        "voter#0",
+        "voter#0 (copy)"
+      ],
+      "stack_out": [
+        "voter#0",
+        "voter#0 (copy)"
+      ]
+    },
+    "923": {
+      "op": "len",
+      "defined_out": [
+        "len%0#0",
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0",
+        "len%0#0"
+      ]
+    },
+    "924": {
+      "op": "pushint 32",
+      "defined_out": [
+        "32",
+        "len%0#0",
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0",
+        "len%0#0",
+        "32"
+      ]
+    },
+    "926": {
+      "op": "==",
+      "defined_out": [
+        "eq%0#0",
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0",
+        "eq%0#0"
+      ]
+    },
+    "927": {
+      "error": "invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "op": "assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>",
+      "stack_out": [
+        "voter#0"
+      ]
+    },
+    "928": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "0",
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0",
+        "0"
+      ]
+    },
+    "929": {
+      "op": "bytec 10 // \"hv\"",
+      "defined_out": [
+        "\"hv\"",
+        "0",
+        "voter#0"
+      ],
+      "stack_out": [
+        "voter#0",
+        "0",
+        "\"hv\""
+      ]
+    },
+    "931": {
+      "op": "app_local_get_ex",
+      "defined_out": [
+        "maybe_exists%0#0",
+        "maybe_value%0#0"
+      ],
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "932": {
+      "op": "intc_0 // 0",
+      "stack_out": [
+        "maybe_value%0#0",
+        "maybe_exists%0#0",
+        "0"
+      ]
+    },
+    "933": {
+      "op": "cover 2",
+      "stack_out": [
+        "0",
+        "maybe_value%0#0",
+        "maybe_exists%0#0"
+      ]
+    },
+    "935": {
+      "op": "select",
+      "defined_out": [
+        "state_get%0#0"
+      ],
+      "stack_out": [
+        "state_get%0#0"
+      ]
+    },
+    "936": {
+      "op": "itob",
+      "defined_out": [
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "937": {
+      "op": "bytec 11 // 0x151f7c75",
+      "defined_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ],
+      "stack_out": [
+        "aggregate%val_as_bytes%0#0",
+        "0x151f7c75"
+      ]
+    },
+    "939": {
+      "op": "swap",
+      "stack_out": [
+        "0x151f7c75",
+        "aggregate%val_as_bytes%0#0"
+      ]
+    },
+    "940": {
+      "op": "concat",
+      "defined_out": [
+        "tmp%2#0"
+      ],
+      "stack_out": [
+        "tmp%2#0"
+      ]
+    },
+    "941": {
+      "op": "log",
+      "stack_out": []
+    },
+    "942": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "943": {
+      "op": "return",
+      "stack_out": []
+    },
+    "944": {
+      "subroutine": "smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.close_poll[routing]",
+      "params": {},
+      "block": "close_poll",
+      "stack_in": [],
+      "op": "txn Sender",
+      "defined_out": [
+        "tmp%0#1"
+      ],
+      "stack_out": [
+        "tmp%0#1"
+      ]
+    },
+    "946": {
+      "op": "global CreatorAddress",
+      "defined_out": [
+        "tmp%0#1",
+        "tmp%1#1"
+      ],
+      "stack_out": [
+        "tmp%0#1",
+        "tmp%1#1"
+      ]
+    },
+    "948": {
+      "op": "==",
+      "defined_out": [
+        "tmp%2#1"
+      ],
+      "stack_out": [
+        "tmp%2#1"
+      ]
+    },
+    "949": {
+      "error": "Only creator can close poll",
+      "op": "assert // Only creator can close poll",
+      "stack_out": []
+    },
+    "950": {
+      "op": "bytec 9 // \"poll_active\"",
+      "defined_out": [
+        "\"poll_active\""
+      ],
+      "stack_out": [
+        "\"poll_active\""
+      ]
+    },
+    "952": {
+      "op": "intc_0 // 0",
+      "defined_out": [
+        "\"poll_active\"",
+        "0"
+      ],
+      "stack_out": [
+        "\"poll_active\"",
+        "0"
+      ]
+    },
+    "953": {
+      "op": "app_global_put",
+      "stack_out": []
+    },
+    "954": {
+      "op": "pushbytes 0x151f7c75000b506f6c6c20636c6f736564",
+      "defined_out": [
+        "0x151f7c75000b506f6c6c20636c6f736564"
+      ],
+      "stack_out": [
+        "0x151f7c75000b506f6c6c20636c6f736564"
+      ]
+    },
+    "973": {
+      "op": "log",
+      "stack_out": []
+    },
+    "974": {
+      "op": "intc_1 // 1",
+      "defined_out": [
+        "1"
+      ],
+      "stack_out": [
+        "1"
+      ]
+    },
+    "975": {
+      "op": "return",
+      "stack_out": []
+    }
+  }
+}

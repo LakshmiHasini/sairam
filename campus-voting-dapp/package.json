@@ -1,0 +1,18 @@
+{
+  "name": "campus-voting-dapp",
+  "version": "1.0.0",
+  "description": "This starter full stack project has been generated using AlgoKit.",
+  "scripts": {
+    "dev": "npm run dev --prefix projects/campus-voting-dapp-frontend",
+    "build": "npm run build --prefix projects/campus-voting-dapp-frontend",
+    "start": "npm run start --prefix projects/campus-voting-dapp-frontend",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

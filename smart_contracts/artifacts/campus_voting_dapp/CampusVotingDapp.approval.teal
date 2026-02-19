@@ -1,0 +1,778 @@
+#pragma version 11
+#pragma typetrack false
+
+// algopy.arc4.ARC4Contract.approval_program() -> uint64:
+main:
+    intcblock 0 1 2 8
+    bytecblock "" "votes_a" "votes_b" "votes_c" "votes_d" "end_time" "token_id" "total_votes" "num_options" "poll_active" "hv" 0x151f7c75 "question" "option_a" "option_b" "option_c" "option_d" "creator"
+    txn ApplicationID
+    bnz main_after_if_else@2
+    // smart_contracts/campus_voting_dapp/contract.py:51
+    // self.question = String("")
+    bytec 12 // "question"
+    bytec_0 // ""
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:52
+    // self.option_a = String("")
+    bytec 13 // "option_a"
+    bytec_0 // ""
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:53
+    // self.option_b = String("")
+    bytec 14 // "option_b"
+    bytec_0 // ""
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:54
+    // self.option_c = String("")
+    bytec 15 // "option_c"
+    bytec_0 // ""
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:55
+    // self.option_d = String("")
+    bytec 16 // "option_d"
+    bytec_0 // ""
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:56
+    // self.num_options = UInt64(0)
+    bytec 8 // "num_options"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:57
+    // self.votes_a = UInt64(0)
+    bytec_1 // "votes_a"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:58
+    // self.votes_b = UInt64(0)
+    bytec_2 // "votes_b"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:59
+    // self.votes_c = UInt64(0)
+    bytec_3 // "votes_c"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:60
+    // self.votes_d = UInt64(0)
+    bytec 4 // "votes_d"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:61
+    // self.end_time = UInt64(0)
+    bytec 5 // "end_time"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:62
+    // self.creator = arc4.Address(Global.zero_address)
+    bytec 17 // "creator"
+    global ZeroAddress
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:63
+    // self.token_id = UInt64(0)
+    bytec 6 // "token_id"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:64
+    // self.total_votes = UInt64(0)
+    bytec 7 // "total_votes"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:65
+    // self.poll_active = UInt64(0)
+    bytec 9 // "poll_active"
+    intc_0 // 0
+    app_global_put
+
+main_after_if_else@2:
+    // smart_contracts/campus_voting_dapp/contract.py:18
+    // class CampusVotingDapp(ARC4Contract):
+    txn NumAppArgs
+    bz main_bare_routing@15
+    txn OnCompletion
+    !
+    assert
+    txn ApplicationID
+    assert
+    pushbytess 0xef49af4a 0xf149b297 0xd1e23ef6 0x62091431 0xf4b41af8 0xbc1d4a5c // method "create_poll(string,string,string,string,string,uint64,uint64,uint64)uint64", method "vote(uint64)string", method "get_results()(uint64,uint64,uint64,uint64)", method "get_poll_info()(string,string,string,string,string,uint64,uint64,uint64,uint64)", method "get_voter_status(address)uint64", method "close_poll()string"
+    txna ApplicationArgs 0
+    match create_poll vote get_results get_poll_info get_voter_status close_poll
+    err
+
+main_bare_routing@15:
+    // smart_contracts/campus_voting_dapp/contract.py:18
+    // class CampusVotingDapp(ARC4Contract):
+    txn OnCompletion
+    switch main___algopy_default_create@16 main_opt_in@17
+    err
+
+main_opt_in@17:
+    // smart_contracts/campus_voting_dapp/contract.py:68
+    // @baremethod(allow_actions=["OptIn"])
+    txn ApplicationID
+    assert
+    // smart_contracts/campus_voting_dapp/contract.py:71
+    // self.has_voted[Txn.sender] = UInt64(0)
+    txn Sender
+    bytec 10 // "hv"
+    intc_0 // 0
+    app_local_put
+    // smart_contracts/campus_voting_dapp/contract.py:68
+    // @baremethod(allow_actions=["OptIn"])
+    intc_1 // 1
+    return
+
+main___algopy_default_create@16:
+    txn ApplicationID
+    !
+    return
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.create_poll[routing]() -> void:
+create_poll:
+    // smart_contracts/campus_voting_dapp/contract.py:73
+    // @abimethod()
+    txna ApplicationArgs 1
+    dup
+    intc_0 // 0
+    extract_uint16 // on error: invalid array length header
+    intc_2 // 2
+    +
+    dig 1
+    len
+    ==
+    assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>
+    extract 2 0
+    txna ApplicationArgs 2
+    dup
+    intc_0 // 0
+    extract_uint16 // on error: invalid array length header
+    intc_2 // 2
+    +
+    dig 1
+    len
+    ==
+    assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>
+    extract 2 0
+    txna ApplicationArgs 3
+    dup
+    intc_0 // 0
+    extract_uint16 // on error: invalid array length header
+    intc_2 // 2
+    +
+    dig 1
+    len
+    ==
+    assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>
+    extract 2 0
+    txna ApplicationArgs 4
+    dup
+    intc_0 // 0
+    extract_uint16 // on error: invalid array length header
+    intc_2 // 2
+    +
+    dig 1
+    len
+    ==
+    assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>
+    extract 2 0
+    txna ApplicationArgs 5
+    dup
+    intc_0 // 0
+    extract_uint16 // on error: invalid array length header
+    intc_2 // 2
+    +
+    dig 1
+    len
+    ==
+    assert // invalid number of bytes for arc4.dynamic_array<arc4.uint8>
+    extract 2 0
+    txna ApplicationArgs 6
+    dup
+    len
+    intc_3 // 8
+    ==
+    assert // invalid number of bytes for arc4.uint64
+    btoi
+    txna ApplicationArgs 7
+    dup
+    len
+    intc_3 // 8
+    ==
+    assert // invalid number of bytes for arc4.uint64
+    btoi
+    txna ApplicationArgs 8
+    dup
+    len
+    intc_3 // 8
+    ==
+    assert // invalid number of bytes for arc4.uint64
+    btoi
+    // smart_contracts/campus_voting_dapp/contract.py:89
+    // assert Txn.sender == Global.creator_address, "Only creator can create polls"
+    txn Sender
+    global CreatorAddress
+    ==
+    assert // Only creator can create polls
+    // smart_contracts/campus_voting_dapp/contract.py:90
+    // assert num_options >= UInt64(2), "Need at least 2 options"
+    dig 2
+    intc_2 // 2
+    >=
+    assert // Need at least 2 options
+    // smart_contracts/campus_voting_dapp/contract.py:91
+    // assert num_options <= UInt64(4), "Maximum 4 options allowed"
+    dig 2
+    pushint 4
+    <=
+    assert // Maximum 4 options allowed
+    // smart_contracts/campus_voting_dapp/contract.py:92
+    // assert duration_secs > UInt64(0), "Duration must be positive"
+    dig 1
+    assert // Duration must be positive
+    // smart_contracts/campus_voting_dapp/contract.py:94
+    // self.question = question
+    bytec 12 // "question"
+    uncover 8
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:95
+    // self.option_a = option_a
+    bytec 13 // "option_a"
+    uncover 7
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:96
+    // self.option_b = option_b
+    bytec 14 // "option_b"
+    uncover 6
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:97
+    // self.option_c = option_c
+    bytec 15 // "option_c"
+    uncover 5
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:98
+    // self.option_d = option_d
+    bytec 16 // "option_d"
+    uncover 4
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:99
+    // self.num_options = num_options
+    bytec 8 // "num_options"
+    uncover 3
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:100
+    // self.votes_a = UInt64(0)
+    bytec_1 // "votes_a"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:101
+    // self.votes_b = UInt64(0)
+    bytec_2 // "votes_b"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:102
+    // self.votes_c = UInt64(0)
+    bytec_3 // "votes_c"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:103
+    // self.votes_d = UInt64(0)
+    bytec 4 // "votes_d"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:104
+    // self.end_time = Global.latest_timestamp + duration_secs
+    global LatestTimestamp
+    uncover 2
+    +
+    bytec 5 // "end_time"
+    swap
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:105
+    // self.creator = arc4.Address(Global.creator_address)
+    bytec 17 // "creator"
+    global CreatorAddress
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:106
+    // self.token_id = token_id
+    bytec 6 // "token_id"
+    swap
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:107
+    // self.total_votes = UInt64(0)
+    bytec 7 // "total_votes"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:108
+    // self.poll_active = UInt64(1)
+    bytec 9 // "poll_active"
+    intc_1 // 1
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:110
+    // return self.end_time
+    intc_0 // 0
+    bytec 5 // "end_time"
+    app_global_get_ex
+    assert // check self.end_time exists
+    // smart_contracts/campus_voting_dapp/contract.py:73
+    // @abimethod()
+    itob
+    bytec 11 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.vote[routing]() -> void:
+vote:
+    // smart_contracts/campus_voting_dapp/contract.py:112
+    // @abimethod()
+    txna ApplicationArgs 1
+    dup
+    len
+    intc_3 // 8
+    ==
+    assert // invalid number of bytes for arc4.uint64
+    btoi
+    dup
+    // smart_contracts/campus_voting_dapp/contract.py:122
+    // assert self.poll_active == UInt64(1), "No active poll"
+    intc_0 // 0
+    bytec 9 // "poll_active"
+    app_global_get_ex
+    assert // check self.poll_active exists
+    intc_1 // 1
+    ==
+    assert // No active poll
+    // smart_contracts/campus_voting_dapp/contract.py:123
+    // assert Global.latest_timestamp < self.end_time, "Poll has ended"
+    global LatestTimestamp
+    intc_0 // 0
+    bytec 5 // "end_time"
+    app_global_get_ex
+    assert // check self.end_time exists
+    <
+    assert // Poll has ended
+    // smart_contracts/campus_voting_dapp/contract.py:124
+    // assert option >= UInt64(1), "Option must be 1-4"
+    dup
+    assert // Option must be 1-4
+    // smart_contracts/campus_voting_dapp/contract.py:125
+    // assert option <= self.num_options, "Invalid option number"
+    intc_0 // 0
+    bytec 8 // "num_options"
+    app_global_get_ex
+    assert // check self.num_options exists
+    <=
+    assert // Invalid option number
+    // smart_contracts/campus_voting_dapp/contract.py:127-128
+    // # Check voter hasn't already voted (local state)
+    // current_vote = self.has_voted[Txn.sender]
+    txn Sender
+    intc_0 // 0
+    bytec 10 // "hv"
+    app_local_get_ex
+    assert // check self.has_voted exists for account
+    // smart_contracts/campus_voting_dapp/contract.py:129
+    // assert current_vote == UInt64(0), "Already voted"
+    !
+    assert // Already voted
+    // smart_contracts/campus_voting_dapp/contract.py:131-132
+    // # Token-gating check: if token_id > 0, require ASA balance >= 1
+    // if self.token_id > UInt64(0):
+    intc_0 // 0
+    bytec 6 // "token_id"
+    app_global_get_ex
+    assert // check self.token_id exists
+    bz vote_after_if_else@3
+    // smart_contracts/campus_voting_dapp/contract.py:134
+    // Txn.sender, self.token_id
+    txn Sender
+    intc_0 // 0
+    bytec 6 // "token_id"
+    app_global_get_ex
+    assert // check self.token_id exists
+    // smart_contracts/campus_voting_dapp/contract.py:133-135
+    // asset_balance, asset_exists = op.AssetHoldingGet.asset_balance(
+    //     Txn.sender, self.token_id
+    // )
+    asset_holding_get AssetBalance
+    // smart_contracts/campus_voting_dapp/contract.py:136
+    // assert asset_exists, "Must hold campus token to vote"
+    assert // Must hold campus token to vote
+    // smart_contracts/campus_voting_dapp/contract.py:137
+    // assert asset_balance >= UInt64(1), "Insufficient campus token balance"
+    assert // Insufficient campus token balance
+
+vote_after_if_else@3:
+    // smart_contracts/campus_voting_dapp/contract.py:139-140
+    // # Record vote in local state
+    // self.has_voted[Txn.sender] = option
+    txn Sender
+    bytec 10 // "hv"
+    dig 2
+    dup
+    cover 3
+    app_local_put
+    // smart_contracts/campus_voting_dapp/contract.py:142-143
+    // # Tally vote
+    // if option == UInt64(1):
+    intc_1 // 1
+    ==
+    bz vote_else_body@5
+    // smart_contracts/campus_voting_dapp/contract.py:144
+    // self.votes_a = self.votes_a + UInt64(1)
+    intc_0 // 0
+    bytec_1 // "votes_a"
+    app_global_get_ex
+    assert // check self.votes_a exists
+    intc_1 // 1
+    +
+    bytec_1 // "votes_a"
+    swap
+    app_global_put
+
+vote_after_if_else@12:
+    // smart_contracts/campus_voting_dapp/contract.py:152
+    // self.total_votes = self.total_votes + UInt64(1)
+    intc_0 // 0
+    bytec 7 // "total_votes"
+    app_global_get_ex
+    assert // check self.total_votes exists
+    intc_1 // 1
+    +
+    bytec 7 // "total_votes"
+    swap
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:112
+    // @abimethod()
+    pushbytes 0x151f7c75001a566f7465207265636f72646564207375636365737366756c6c79
+    log
+    intc_1 // 1
+    return
+
+vote_else_body@5:
+    // smart_contracts/campus_voting_dapp/contract.py:145
+    // elif option == UInt64(2):
+    dup
+    intc_2 // 2
+    ==
+    bz vote_else_body@7
+    // smart_contracts/campus_voting_dapp/contract.py:146
+    // self.votes_b = self.votes_b + UInt64(1)
+    intc_0 // 0
+    bytec_2 // "votes_b"
+    app_global_get_ex
+    assert // check self.votes_b exists
+    intc_1 // 1
+    +
+    bytec_2 // "votes_b"
+    swap
+    app_global_put
+    b vote_after_if_else@12
+
+vote_else_body@7:
+    // smart_contracts/campus_voting_dapp/contract.py:147
+    // elif option == UInt64(3):
+    dup
+    pushint 3
+    ==
+    bz vote_else_body@9
+    // smart_contracts/campus_voting_dapp/contract.py:148
+    // self.votes_c = self.votes_c + UInt64(1)
+    intc_0 // 0
+    bytec_3 // "votes_c"
+    app_global_get_ex
+    assert // check self.votes_c exists
+    intc_1 // 1
+    +
+    bytec_3 // "votes_c"
+    swap
+    app_global_put
+    b vote_after_if_else@12
+
+vote_else_body@9:
+    // smart_contracts/campus_voting_dapp/contract.py:150
+    // self.votes_d = self.votes_d + UInt64(1)
+    intc_0 // 0
+    bytec 4 // "votes_d"
+    app_global_get_ex
+    assert // check self.votes_d exists
+    intc_1 // 1
+    +
+    bytec 4 // "votes_d"
+    swap
+    app_global_put
+    b vote_after_if_else@12
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_results[routing]() -> void:
+get_results:
+    // smart_contracts/campus_voting_dapp/contract.py:160
+    // arc4.UInt64(self.votes_a),
+    intc_0 // 0
+    bytec_1 // "votes_a"
+    app_global_get_ex
+    assert // check self.votes_a exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:161
+    // arc4.UInt64(self.votes_b),
+    intc_0 // 0
+    bytec_2 // "votes_b"
+    app_global_get_ex
+    assert // check self.votes_b exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:162
+    // arc4.UInt64(self.votes_c),
+    intc_0 // 0
+    bytec_3 // "votes_c"
+    app_global_get_ex
+    assert // check self.votes_c exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:163
+    // arc4.UInt64(self.votes_d),
+    intc_0 // 0
+    bytec 4 // "votes_d"
+    app_global_get_ex
+    assert // check self.votes_d exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:159-164
+    // return arc4.Tuple((
+    //     arc4.UInt64(self.votes_a),
+    //     arc4.UInt64(self.votes_b),
+    //     arc4.UInt64(self.votes_c),
+    //     arc4.UInt64(self.votes_d),
+    // ))
+    uncover 3
+    uncover 3
+    concat
+    uncover 2
+    concat
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:156
+    // @abimethod(readonly=True)
+    bytec 11 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_poll_info[routing]() -> void:
+get_poll_info:
+    // smart_contracts/campus_voting_dapp/contract.py:183
+    // arc4.String(self.question),
+    intc_0 // 0
+    bytec 12 // "question"
+    app_global_get_ex
+    assert // check self.question exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:184
+    // arc4.String(self.option_a),
+    intc_0 // 0
+    bytec 13 // "option_a"
+    app_global_get_ex
+    assert // check self.option_a exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:185
+    // arc4.String(self.option_b),
+    intc_0 // 0
+    bytec 14 // "option_b"
+    app_global_get_ex
+    assert // check self.option_b exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:186
+    // arc4.String(self.option_c),
+    intc_0 // 0
+    bytec 15 // "option_c"
+    app_global_get_ex
+    assert // check self.option_c exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:187
+    // arc4.String(self.option_d),
+    intc_0 // 0
+    bytec 16 // "option_d"
+    app_global_get_ex
+    assert // check self.option_d exists
+    dup
+    len
+    itob
+    extract 6 2
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:188
+    // arc4.UInt64(self.num_options),
+    intc_0 // 0
+    bytec 8 // "num_options"
+    app_global_get_ex
+    assert // check self.num_options exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:189
+    // arc4.UInt64(self.end_time),
+    intc_0 // 0
+    bytec 5 // "end_time"
+    app_global_get_ex
+    assert // check self.end_time exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:190
+    // arc4.UInt64(self.token_id),
+    intc_0 // 0
+    bytec 6 // "token_id"
+    app_global_get_ex
+    assert // check self.token_id exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:191
+    // arc4.UInt64(self.total_votes),
+    intc_0 // 0
+    bytec 7 // "total_votes"
+    app_global_get_ex
+    assert // check self.total_votes exists
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:182-192
+    // return arc4.Tuple((
+    //     arc4.String(self.question),
+    //     arc4.String(self.option_a),
+    //     arc4.String(self.option_b),
+    //     arc4.String(self.option_c),
+    //     arc4.String(self.option_d),
+    //     arc4.UInt64(self.num_options),
+    //     arc4.UInt64(self.end_time),
+    //     arc4.UInt64(self.token_id),
+    //     arc4.UInt64(self.total_votes),
+    // ))
+    dig 8
+    len
+    pushint 42
+    +
+    dup
+    itob
+    extract 6 2
+    pushbytes 0x002a
+    swap
+    concat
+    dig 9
+    len
+    uncover 2
+    +
+    dup
+    itob
+    extract 6 2
+    uncover 2
+    swap
+    concat
+    dig 8
+    len
+    uncover 2
+    +
+    dup
+    itob
+    extract 6 2
+    uncover 2
+    swap
+    concat
+    dig 7
+    len
+    uncover 2
+    +
+    itob
+    extract 6 2
+    concat
+    uncover 4
+    concat
+    uncover 3
+    concat
+    uncover 2
+    concat
+    swap
+    concat
+    uncover 5
+    concat
+    uncover 4
+    concat
+    uncover 3
+    concat
+    uncover 2
+    concat
+    swap
+    concat
+    // smart_contracts/campus_voting_dapp/contract.py:166
+    // @abimethod(readonly=True)
+    bytec 11 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.get_voter_status[routing]() -> void:
+get_voter_status:
+    // smart_contracts/campus_voting_dapp/contract.py:194
+    // @abimethod(readonly=True)
+    txna ApplicationArgs 1
+    dup
+    len
+    pushint 32
+    ==
+    assert // invalid number of bytes for arc4.static_array<arc4.uint8, 32>
+    // smart_contracts/campus_voting_dapp/contract.py:197
+    // return arc4.UInt64(self.has_voted.get(voter.native, default=UInt64(0)))
+    intc_0 // 0
+    bytec 10 // "hv"
+    app_local_get_ex
+    intc_0 // 0
+    cover 2
+    select
+    itob
+    // smart_contracts/campus_voting_dapp/contract.py:194
+    // @abimethod(readonly=True)
+    bytec 11 // 0x151f7c75
+    swap
+    concat
+    log
+    intc_1 // 1
+    return
+
+
+// smart_contracts.campus_voting_dapp.contract.CampusVotingDapp.close_poll[routing]() -> void:
+close_poll:
+    // smart_contracts/campus_voting_dapp/contract.py:202
+    // assert Txn.sender == Global.creator_address, "Only creator can close poll"
+    txn Sender
+    global CreatorAddress
+    ==
+    assert // Only creator can close poll
+    // smart_contracts/campus_voting_dapp/contract.py:203
+    // self.poll_active = UInt64(0)
+    bytec 9 // "poll_active"
+    intc_0 // 0
+    app_global_put
+    // smart_contracts/campus_voting_dapp/contract.py:199
+    // @abimethod()
+    pushbytes 0x151f7c75000b506f6c6c20636c6f736564
+    log
+    intc_1 // 1
+    return

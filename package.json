@@ -1,0 +1,15 @@
+{
+  "name": "sai-ram",
+  "version": "1.0.0",
+  "description": "This project has been generated using AlgoKit. See below for default getting started instructions.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm run dev --prefix campus-voting-dapp",
+    "build": "npm run build --prefix campus-voting-dapp",
+    "start": "npm run start --prefix campus-voting-dapp",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
