@@ -1,0 +1,8 @@
+{
+  "outputDirectory": "dist",
+  "buildCommand": "npm install && npm run build",
+  "devCommand": "npm run dev",
+  "env": {
+    "VITE_APP_ID": "@VITE_APP_ID"
+  }
+}

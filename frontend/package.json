@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node node_modules/.bin/vite",
-    "build": "node node_modules/.bin/vite build",
+    "dev": "npx vite",
+    "build": "npx vite build",
     "lint": "eslint .",
-    "preview": "node node_modules/.bin/vite preview"
+    "preview": "npx vite preview"
   },
   "dependencies": {
     "@algorandfoundation/algokit-utils": "^9.2.0",
