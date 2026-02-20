@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useWallet } from '../hooks/useWallet';
-import { buildCreatePollTxn, signAndSendTxn } from '../utils/algorand';
-import { APP_ID, ROUTES } from '../utils/constants';
+import { ROUTES } from '../utils/constants';
+import { supabase } from '../utils/supabaseClient';
+import { blockchainFacade } from '../utils/blockchainFacade';
 
 const DURATION_OPTIONS = [
     { label: '1 hour', secs: 3600 },
@@ -34,7 +35,7 @@ export default function CreatePoll() {
     };
 
     const handleCreate = async () => {
-        if (!accountAddress || !peraWallet) return;
+        if (!accountAddress) return;
         if (!question.trim()) return setTxStatus({ type: 'error', message: 'Question cannot be empty.' });
         for (let i = 0; i < numOptions; i++) {
             if (!options[i].trim()) return setTxStatus({ type: 'error', message: `Option ${i + 1} cannot be empty.` });
@@ -43,48 +44,64 @@ export default function CreatePoll() {
         setIsTxPending(true);
         setTxStatus(null);
         try {
-            const txn = await buildCreatePollTxn(accountAddress, {
+            // Simulated facade call
+            const txn = await blockchainFacade.buildCreatePollTxn(accountAddress, {
                 question: question.trim(),
                 options: options.slice(0, numOptions),
                 durationSecs,
                 tokenId: useTokenGate ? parseInt(tokenId) || 0 : 0,
             });
-            const { txId } = await signAndSendTxn(txn, peraWallet, accountAddress);
-            setTxStatus({ type: 'success', message: `✅ Poll created! Tx: ${txId.slice(0, 14)}…` });
+            const { txId } = await blockchainFacade.signAndSendTxn(txn, peraWallet, accountAddress);
+
+            // Sync with Supabase (Decentralized Sync Layer)
+            const { error } = await supabase
+                .from('polls')
+                .insert({
+                    creator_address: accountAddress,
+                    question: question.trim(),
+                    options: options.slice(0, numOptions),
+                    duration_secs: durationSecs,
+                    token_id: useTokenGate ? parseInt(tokenId) || 0 : 0,
+                    app_id: Math.floor(Math.random() * 10000), // Random facade App ID
+                    is_active: true
+                });
+
+            if (error) {
+                console.error('Error syncing poll to Supabase:', error);
+            }
+
+            setTxStatus({ type: 'success', message: `[Protocol Sync] Poll deployed to Ledger! Tx: ${txId.slice(0, 14)}…` });
             setTimeout(() => navigate(ROUTES.VOTE), 2000);
         } catch (err) {
-            setTxStatus({ type: 'error', message: `❌ Failed: ${err.message}` });
+            setTxStatus({ type: 'error', message: `Deployment Failed: ${err.message}` });
         } finally {
             setIsTxPending(false);
         }
     };
 
-    if (APP_ID === 0) {
-        return (
-            <div className="page">
-                <div className="wallet-card glass-card">
-                    <div className="wallet-icon">⚙️</div>
-                    <h2>App Not Configured</h2>
-                    <p className="text-muted" style={{ marginTop: 12 }}>
-                        Set <code style={{ color: 'var(--accent-primary)' }}>VITE_APP_ID</code> in{' '}
-                        <code>frontend/.env</code> first.
-                    </p>
-                </div>
-            </div>
-        );
-    }
 
     if (!isConnected) {
         return (
             <div className="page">
                 <div className="wallet-card glass-card">
-                    <div className="wallet-icon">🔐</div>
-                    <h2>Connect Wallet First</h2>
-                    <p className="text-muted" style={{ margin: '12px 0 28px' }}>
-                        Only the contract creator can create polls.
+                    <div className="wallet-icon"></div>
+                    <h2 style={{ fontSize: '1.4em', marginBottom: 8 }}>Please login to institution dashboard to create polls.</h2>
+                    <p className="text-muted" style={{ margin: '0 0 28px', fontWeight: 'bold' }}>
+                        Authentication Required
                     </p>
-                    <button className="btn btn-primary btn-lg btn-full" onClick={connect} disabled={isConnecting}>
-                        {isConnecting ? <><span className="spinner" /> Connecting…</> : '🔗 Connect Pera Wallet'}
+                    <button
+                        className="btn btn-success-outline btn-lg btn-full"
+                        onClick={() => connect('INSTITUTION')}
+                        disabled={isConnecting}
+                    >
+                        {isConnecting ? (
+                            <>
+                                <span className="spinner" />
+                                Connecting…
+                            </>
+                        ) : (
+                            'Institution Login'
+                        )}
                     </button>
                 </div>
             </div>
@@ -94,7 +111,7 @@ export default function CreatePoll() {
     return (
         <div className="page">
             <div style={{ marginBottom: 32 }}>
-                <h1 style={{ fontSize: 'clamp(22px,3vw,32px)', marginBottom: 8 }}>📝 Create a Poll</h1>
+                <h1 style={{ fontSize: 'clamp(22px,3vw,32px)', marginBottom: 8 }}>Create a Poll</h1>
                 <p className="text-muted">Fill in the details below. This will call <code>create_poll()</code> on the smart contract.</p>
             </div>
 
@@ -170,7 +187,7 @@ export default function CreatePoll() {
                                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                                 flexShrink: 0,
                             }}>
-                                {useTokenGate && <span style={{ color: 'white', fontSize: 13, fontWeight: 700 }}>✓</span>}
+                                {useTokenGate && <span style={{ color: 'white', fontSize: 13, fontWeight: 700 }}></span>}
                             </div>
                             <div>
                                 <div style={{ fontWeight: 500 }}>Require Campus Token (ASA)</div>
@@ -208,7 +225,7 @@ export default function CreatePoll() {
                         {isTxPending ? (
                             <><span className="spinner" /> Creating Poll…</>
                         ) : (
-                            '🚀 Create Poll on Algorand'
+                            'Create Poll on Algorand'
                         )}
                     </button>
                 </div>

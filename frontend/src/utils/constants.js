@@ -2,18 +2,19 @@
 // Campus Voting DApp — Algorand Configuration Constants
 // ======================================================
 
-// Algorand Testnet App ID (set this after deployment)
-// Run: algokit project deploy testnet
-// Then update VITE_APP_ID in frontend/.env
+// Algorand Testnet App ID
 export const APP_ID = parseInt(import.meta.env.VITE_APP_ID || '0');
 
-// Algorand Testnet Node
-export const ALGOD_SERVER = 'https://testnet-api.algonode.cloud';
+// Backend API URL (Force localhost for now)
+export const API_URL = 'http://localhost:7860';
+
+// Algorand Testnet Node (Prioritize .env, fallback to Nodely)
+export const ALGOD_SERVER = import.meta.env.VITE_ALGOD_URL || 'https://testnet-api.4160.nodely.dev';
 export const ALGOD_PORT = '';
 export const ALGOD_TOKEN = '';
 
 // Algorand Testnet Indexer
-export const INDEXER_SERVER = 'https://testnet-idx.algonode.cloud';
+export const INDEXER_SERVER = import.meta.env.VITE_INDEXER_URL || 'https://testnet-idx.4160.nodely.dev';
 export const INDEXER_PORT = '';
 export const INDEXER_TOKEN = '';
 

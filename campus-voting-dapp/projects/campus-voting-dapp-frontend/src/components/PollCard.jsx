@@ -45,9 +45,9 @@ export default function PollCard({ pollData, showLink = true }) {
                     <p className="poll-question">{question || 'No active poll'}</p>
                     <div className="poll-meta">
                         <span>{isActive ? <span className="dot-active" /> : <span className="dot-ended" />} {isActive ? 'Active' : 'Ended'}</span>
-                        <span>⏱ {countdown}</span>
-                        <span>🗳 {totalVotes} vote{totalVotes !== 1 ? 's' : ''}</span>
-                        {tokenId > 0 && <span>🔒 Token-gated</span>}
+                        <span>{countdown}</span>
+                        <span>{totalVotes} vote{totalVotes !== 1 ? 's' : ''}</span>
+                        {tokenId > 0 && <span>Token-gated</span>}
                     </div>
                 </div>
                 <span className={`badge ${isActive ? 'badge-active' : 'badge-ended'}`}>
@@ -73,7 +73,7 @@ export default function PollCard({ pollData, showLink = true }) {
                         to={isActive ? ROUTES.VOTE : ROUTES.RESULTS}
                         className="btn btn-primary btn-sm"
                     >
-                        {isActive ? '🗳️ Vote Now' : '📊 See Results'}
+                        {isActive ? 'Vote Now' : 'See Results'}
                     </Link>
                 </div>
             )}

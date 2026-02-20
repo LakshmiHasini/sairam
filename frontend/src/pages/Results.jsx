@@ -42,7 +42,7 @@ export default function Results() {
             <div className="page">
                 <div className="loading-screen">
                     <div className="spinner spinner-lg" />
-                    <p className="text-muted">Fetching results from Algorand Testnet…</p>
+                    <p className="text-muted">Syncing consensus from Decentralized Subledger…</p>
                 </div>
             </div>
         );
@@ -54,7 +54,7 @@ export default function Results() {
                 <div className="empty-state glass-card" style={{ padding: 48 }}>
                     <div className="empty-state-icon">📡</div>
                     <h3>Could Not Fetch Results</h3>
-                    <p>Unable to connect to Algorand Testnet. Check your connection.</p>
+                    <p>Unable to synchronize with the Decentralized Consensus Bridge. Check the node health.</p>
                     <button className="btn btn-primary" style={{ marginTop: 20 }} onClick={refresh}>
                         Retry
                     </button>
@@ -154,7 +154,7 @@ export default function Results() {
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(200px,1fr))', gap: 16 }}>
                     {[
                         { label: 'App ID', value: APP_ID },
-                        { label: 'Network', value: 'Algorand Testnet' },
+                        { label: 'Network', value: 'Decentralized Subnet' },
                         { label: 'Options', value: numOptions },
                         { label: 'Token-gated', value: pollData.tokenId > 0 ? `ASA ${pollData.tokenId}` : 'No' },
                         { label: 'Status', value: pollData.pollActive === 1 ? '🟢 Active' : '🔴 Ended' },

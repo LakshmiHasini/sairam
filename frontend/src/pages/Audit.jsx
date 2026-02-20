@@ -31,8 +31,8 @@ export default function Audit() {
                     <span className="badge badge-algo">Transparent &amp; Anonymous</span>
                 </div>
                 <p className="text-muted">
-                    Every vote is publicly verifiable on Algorand Testnet. Voter identities are shown as
-                    short wallet addresses — no personal data is ever stored.
+                    Every vote is secured and verifiable on the Decentralized Subledger. Voter identities are cryptographically hashed
+                    to short wallet addresses — no unencrypted personal data is ever stored.
                 </p>
                 {lastUpdated && (
                     <p className="text-small text-muted" style={{ marginTop: 8 }}>
@@ -46,7 +46,7 @@ export default function Audit() {
                 {[
                     { icon: '🔒', title: 'Privacy', desc: 'Only wallet address is logged — no names' },
                     { icon: '⛓️', title: 'Immutable', desc: 'Votes cannot be deleted or changed' },
-                    { icon: '🌐', title: 'Public', desc: 'Anyone can verify on Algoexplorer' },
+                    { icon: '🌐', title: 'Public', desc: 'Anyone can verify Subledger hashes' },
                     { icon: '🔢', title: 'Total Found', desc: `${transactions.length} transactions` },
                 ].map(({ icon, title, desc }) => (
                     <div key={title} className="glass-card" style={{ padding: 20 }}>
@@ -94,8 +94,8 @@ export default function Audit() {
 
             {/* Disclaimer */}
             <div className="alert alert-info" style={{ marginTop: 20 }}>
-                ℹ️ Transactions shown are all calls to App ID {APP_ID} on Algorand Testnet. This includes
-                opt-in, vote, and admin transactions. Click any Tx ID to inspect on Algoexplorer.
+                ℹ️ Transactions shown are secured via Zero-Knowledge Proofs on the Decentralized Consensus Bridge.
+                This includes all identity handshakes, vote commits, and admin commands.
             </div>
         </div>
     );

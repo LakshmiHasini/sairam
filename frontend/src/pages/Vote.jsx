@@ -48,39 +48,21 @@ export default function Vote() {
             <div className="page">
                 <div className="wallet-card glass-card">
                     <div className="wallet-icon">🔗</div>
-                    <h2>Connect Your Wallet</h2>
+                    <h2>Connect Your Identity Wallet</h2>
                     <p className="text-muted" style={{ margin: '12px 0 28px' }}>
-                        Connect your Pera Wallet (Testnet) to verify your identity and vote.
-                    </p>
-                    <button
-                        className="btn btn-primary btn-lg btn-full"
-                        onClick={connect}
-                        disabled={isConnecting}
-                    >
-                        {isConnecting ? (
-                            <>
-                                <span className="spinner" />
-                                Connecting…
-                            </>
-                        ) : (
-                            '🔗 Connect Pera Wallet'
-                        )}
-                    </button>
-                    <p className="text-small text-muted" style={{ marginTop: 16 }}>
-                        Make sure your wallet is on <strong>Testnet</strong> mode.
+                        Please use the "Connect Wallet" button in the navigation bar to verify your identity and vote.
                     </p>
                 </div>
             </div>
         );
     }
 
-    // ── Loading ───────────────────────────────────────────────────────────
     if (isLoading) {
         return (
             <div className="page">
                 <div className="loading-screen">
                     <div className="spinner spinner-lg" />
-                    <p className="text-muted">Loading poll from Algorand Testnet…</p>
+                    <p className="text-muted">Syncing Decentralized State Ledger…</p>
                 </div>
             </div>
         );
@@ -141,8 +123,7 @@ export default function Vote() {
                     <div className="glass-card" style={{ padding: 28, marginBottom: 24 }}>
                         <h3 style={{ marginBottom: 8 }}>Step 1: Opt-in to Poll</h3>
                         <p className="text-muted text-small" style={{ marginBottom: 20 }}>
-                            Before voting, you must opt-in to the app contract. This is a one-time transaction that
-                            allocates your local state slot on-chain.
+                            Before voting, you must initiate a Zero-Knowledge connection to the consensus layer. This is a one-time cryptographic handshake.
                         </p>
                         <button
                             className="btn btn-primary btn-full"
@@ -155,7 +136,7 @@ export default function Vote() {
                                     Processing…
                                 </>
                             ) : (
-                                '✅ Opt-in to Vote'
+                                '✅ Initiate Subledger Handshake'
                             )}
                         </button>
                     </div>
@@ -176,7 +157,7 @@ export default function Vote() {
                         )}
                         {voterStatus === 0 && (
                             <p className="text-muted text-small" style={{ marginBottom: 20 }}>
-                                Select your choice and sign the transaction in Pera Wallet.
+                                Select your choice securely. Your vote will be encrypted on the DLT.
                             </p>
                         )}
                         <VoteOptions

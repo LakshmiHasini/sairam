@@ -23,7 +23,7 @@ export default function AuditTable({ transactions, isLoading }) {
     if (!transactions || transactions.length === 0) {
         return (
             <div className="empty-state">
-                <div className="empty-state-icon">🔍</div>
+                <div className="empty-state-icon"></div>
                 <h3>No transactions yet</h3>
                 <p>Vote transactions will appear here once the poll receives votes.</p>
             </div>

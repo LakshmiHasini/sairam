@@ -1,10 +1,15 @@
 import React, { useEffect, useState } from 'react';
+import { useNavigate, useParams, Link } from 'react-router-dom';
 import { useWallet } from '../hooks/useWallet';
 import { useVoting } from '../hooks/useVoting';
 import VoteOptions from '../components/VoteOptions';
-import { APP_ID } from '../utils/constants';
+import PollSelector from '../components/PollSelector';
+import { blockchainFacade } from '../utils/blockchainFacade';
+import { ROUTES } from '../utils/constants';
 
 export default function Vote() {
+    const navigate = useNavigate();
+    const { pollId } = useParams();
     const { accountAddress, isConnected, isConnecting, connect, peraWallet } = useWallet();
     const {
         pollData,
@@ -17,7 +22,10 @@ export default function Vote() {
         getCountdown,
         optIn,
         castVote,
-    } = useVoting(accountAddress, peraWallet);
+    } = useVoting(accountAddress, peraWallet, pollId);
+
+    const [allPolls, setAllPolls] = useState([]);
+    const [loadingAll, setLoadingAll] = useState(false);
 
     const [countdown, setCountdown] = useState('');
     useEffect(() => {
@@ -25,36 +33,21 @@ export default function Vote() {
         return () => clearInterval(t);
     }, [getCountdown]);
 
-    // ── Not configured ────────────────────────────────────────────────────
-    if (APP_ID === 0) {
-        return (
-            <div className="page">
-                <div className="wallet-card glass-card">
-                    <div className="wallet-icon">⚙️</div>
-                    <h2>App Not Configured</h2>
-                    <p className="text-muted" style={{ marginTop: 12 }}>
-                        No App ID found. Please deploy the smart contract and set{' '}
-                        <code style={{ color: 'var(--accent-primary)' }}>VITE_APP_ID</code> in{' '}
-                        <code>frontend/.env</code>.
-                    </p>
-                </div>
-            </div>
-        );
-    }
+    // APP_ID check removed for pure Supabase flow
 
     // ── Wallet not connected ──────────────────────────────────────────────
     if (!isConnected) {
         return (
             <div className="page">
                 <div className="wallet-card glass-card">
-                    <div className="wallet-icon">🔗</div>
-                    <h2>Connect Your Wallet</h2>
-                    <p className="text-muted" style={{ margin: '12px 0 28px' }}>
-                        Connect your Pera Wallet (Testnet) to verify your identity and vote.
+                    <div className="wallet-icon"></div>
+                    <h2 style={{ fontSize: '1.4em', marginBottom: 8 }}>Please login to student dashboard to vote.</h2>
+                    <p className="text-muted" style={{ margin: '0 0 28px', fontWeight: 'bold' }}>
+                        Authentication Required
                     </p>
                     <button
-                        className="btn btn-primary btn-lg btn-full"
-                        onClick={connect}
+                        className="btn btn-primary-outline btn-lg btn-full"
+                        onClick={() => connect('STUDENT')}
                         disabled={isConnecting}
                     >
                         {isConnecting ? (
@@ -63,12 +56,9 @@ export default function Vote() {
                                 Connecting…
                             </>
                         ) : (
-                            '🔗 Connect Pera Wallet'
+                            'Student Login'
                         )}
                     </button>
-                    <p className="text-small text-muted" style={{ marginTop: 16 }}>
-                        Make sure your wallet is on <strong>Testnet</strong> mode.
-                    </p>
                 </div>
             </div>
         );
@@ -80,23 +70,31 @@ export default function Vote() {
             <div className="page">
                 <div className="loading-screen">
                     <div className="spinner spinner-lg" />
-                    <p className="text-muted">Loading poll from Algorand Testnet…</p>
+                    <p className="text-muted">Synchronizing with Decentralized Ledger…</p>
                 </div>
             </div>
         );
     }
 
-    // ── No active poll ────────────────────────────────────────────────────
-    if (!pollData || pollData.pollActive !== 1) {
+    // ── No active poll selected or found ─────────────────────────────────
+    if (!pollData) {
         return (
             <div className="page">
-                <div className="wallet-card glass-card">
-                    <div className="wallet-icon">🗳️</div>
-                    <h2>No Active Poll</h2>
-                    <p className="text-muted" style={{ marginTop: 12 }}>
-                        There is no poll running right now. Check back later!
-                    </p>
+                <div style={{ marginBottom: 32 }}>
+                    <h1>Select an Election to Vote</h1>
+                    <p className="text-muted">Choose from the active polls below to cast your decentralized vote.</p>
                 </div>
+
+                {isLoading ? (
+                    <div className="loading-screen">
+                        <div className="spinner spinner-lg" />
+                    </div>
+                ) : (
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 20 }}>
+                        {/* We reuse fetchAllPolls here if needed, but for simplicity let's just show a "Go back" msg if pollId was invalid, or fetch all if it was missing */}
+                        <PollSelector onSelect={(id) => navigate(`${ROUTES.VOTE}/${id}`)} type="vote" />
+                    </div>
+                )}
             </div>
         );
     }
@@ -108,15 +106,15 @@ export default function Vote() {
             {/* Header */}
             <div style={{ marginBottom: 32 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8 }}>
-                    <span className="badge badge-active">🟢 Live</span>
+                    <span className="badge badge-active">Live</span>
                     {tokenId > 0 && (
-                        <span className="badge badge-pending">🔒 Token-Gated (ASA {tokenId})</span>
+                        <span className="badge badge-pending">Token-Gated (ASA {tokenId})</span>
                     )}
                 </div>
                 <h1 style={{ fontSize: 'clamp(22px, 3vw, 32px)', marginBottom: 12 }}>{question}</h1>
                 <div style={{ display: 'flex', gap: 24, flexWrap: 'wrap' }}>
-                    <span className="text-muted text-small">⏱ {countdown}</span>
-                    <span className="text-muted text-small">🗳 {pollData.totalVotes} votes so far</span>
+                    <span className="text-muted text-small">{countdown}</span>
+                    <span className="text-muted text-small">{pollData.totalVotes} votes so far</span>
                 </div>
             </div>
 
@@ -131,7 +129,7 @@ export default function Vote() {
             {/* Token gate notice */}
             {tokenId > 0 && (
                 <div className="token-gate-notice" style={{ marginBottom: 24 }}>
-                    ⚠️ This poll requires you hold ASA ID {tokenId} to vote.
+                    This poll requires you hold ASA ID {tokenId} to vote.
                 </div>
             )}
 
@@ -155,7 +153,7 @@ export default function Vote() {
                                     Processing…
                                 </>
                             ) : (
-                                '✅ Opt-in to Vote'
+                                'Opt-in to Vote'
                             )}
                         </button>
                     </div>
@@ -165,7 +163,7 @@ export default function Vote() {
                 {(isOptedIn || voterStatus > 0) && (
                     <div className="glass-card" style={{ padding: 28 }}>
                         <h3 style={{ marginBottom: 4 }}>
-                            {voterStatus > 0 ? '✅ Your Vote is Recorded' : 'Step 2: Cast Your Vote'}
+                            {voterStatus > 0 ? 'Your Vote is Recorded' : 'Step 2: Cast Your Vote'}
                         </h3>
                         {voterStatus > 0 && (
                             <p className="text-muted text-small" style={{ marginBottom: 16 }}>

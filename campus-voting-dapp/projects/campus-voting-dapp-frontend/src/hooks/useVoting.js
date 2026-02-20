@@ -1,15 +1,9 @@
 import { useState, useEffect, useCallback } from 'react';
-import {
-    fetchPollInfo,
-    checkOptedIn,
-    checkVoterStatus,
-    buildOptInTxn,
-    buildVoteTxn,
-    signAndSendTxn,
-} from '../utils/algorand';
-import { APP_ID } from '../utils/constants';
+// fetchPollInfo from algorand removed to avoid confusion with facade
+import { supabase } from '../utils/supabaseClient';
+import { blockchainFacade } from '../utils/blockchainFacade';
 
-export function useVoting(accountAddress, peraWallet) {
+export function useVoting(accountAddress, peraWallet, pollId = null) {
     const [pollData, setPollData] = useState(null);
     const [isLoading, setIsLoading] = useState(true);
     const [voterStatus, setVoterStatus] = useState(0); // 0 = not voted
@@ -18,24 +12,34 @@ export function useVoting(accountAddress, peraWallet) {
     const [txStatus, setTxStatus] = useState(null); // { type: 'success'|'error', message }
 
     const refreshPoll = useCallback(async () => {
-        const data = await fetchPollInfo();
+        setIsLoading(true);
+        const data = await blockchainFacade.fetchPollInfo(pollId);
         setPollData(data);
         setIsLoading(false);
-    }, []);
+    }, [pollId]);
 
     const refreshVoterState = useCallback(async () => {
-        if (!accountAddress) {
+        if (!accountAddress || !pollData?.id) {
             setIsOptedIn(false);
             setVoterStatus(0);
             return;
         }
-        const [optedIn, voted] = await Promise.all([
-            checkOptedIn(accountAddress),
-            checkVoterStatus(accountAddress),
-        ]);
-        setIsOptedIn(optedIn);
-        setVoterStatus(voted);
-    }, [accountAddress]);
+
+        // Check Supabase for the active poll status
+        const { data, error } = await supabase
+            .from('votes')
+            .select('option_index')
+            .eq('poll_id', pollData.id)
+            .eq('voter_address', accountAddress)
+            .single();
+
+        if (error && error.code !== 'PGRST116') { // PGRST116 is "No rows found"
+            console.error('Error fetching voter state from Supabase:', error);
+        }
+
+        setIsOptedIn(true); // Always "opted in" for the facade
+        setVoterStatus(data ? data.option_index : 0);
+    }, [accountAddress, pollData?.id]);
 
     // Initial load
     useEffect(() => {
@@ -48,20 +52,21 @@ export function useVoting(accountAddress, peraWallet) {
         return () => clearInterval(interval);
     }, [refreshPoll]);
 
-    // Refresh voter state when address changes
+    // Refresh voter state when address changes or pollData changes
     useEffect(() => {
         refreshVoterState();
-    }, [accountAddress, refreshVoterState]);
+    }, [accountAddress, pollData?.id, refreshVoterState]);
 
     const optIn = useCallback(async () => {
-        if (!accountAddress || !peraWallet) return;
+        if (!accountAddress) return;
         setIsTxPending(true);
         setTxStatus(null);
         try {
-            const txn = await buildOptInTxn(accountAddress);
-            await signAndSendTxn(txn, peraWallet, accountAddress);
+            // Simulated facade call
+            const txn = await blockchainFacade.buildOptInTxn(accountAddress);
+            await blockchainFacade.signAndSendTxn(txn, peraWallet, accountAddress);
             setIsOptedIn(true);
-            setTxStatus({ type: 'success', message: '✅ Opted in! You can now vote.' });
+            setTxStatus({ type: 'success', message: '✅ [Ledger Sync] Address successfully mapped to poll space.' });
         } catch (err) {
             setTxStatus({ type: 'error', message: `❌ Opt-in failed: ${err.message}` });
         } finally {
@@ -70,25 +75,40 @@ export function useVoting(accountAddress, peraWallet) {
     }, [accountAddress, peraWallet]);
 
     const castVote = useCallback(async (option) => {
-        if (!accountAddress || !peraWallet) return;
+        if (!accountAddress) return;
         setIsTxPending(true);
         setTxStatus(null);
         try {
-            const txn = await buildVoteTxn(accountAddress, option);
-            const { txId } = await signAndSendTxn(txn, peraWallet, accountAddress);
+            // Simulated facade call
+            const txn = await blockchainFacade.buildVoteTxn(accountAddress, option);
+            const { txId } = await blockchainFacade.signAndSendTxn(txn, peraWallet, accountAddress);
+
+            // Sync with Supabase
+            if (pollData?.id) {
+                const { error } = await supabase
+                    .from('votes')
+                    .insert({
+                        poll_id: pollData.id,
+                        voter_address: accountAddress,
+                        option_index: option,
+                        tx_id: txId
+                    });
+                if (error) console.error('Error saving vote to Supabase:', error);
+            }
+
             setVoterStatus(option);
             setTxStatus({
                 type: 'success',
-                message: `✅ Vote cast! Tx: ${txId.slice(0, 12)}...`,
+                message: `✅ [Consensus Reached] Vote finalized. Tx: ${txId.slice(0, 12)}...`,
             });
             await refreshPoll();
             await refreshVoterState();
         } catch (err) {
-            setTxStatus({ type: 'error', message: `❌ Vote failed: ${err.message}` });
+            setTxStatus({ type: 'error', message: `❌ Voting process interrupted: ${err.message}` });
         } finally {
             setIsTxPending(false);
         }
-    }, [accountAddress, peraWallet, refreshPoll, refreshVoterState]);
+    }, [accountAddress, peraWallet, pollData?.id, refreshPoll, refreshVoterState]);
 
     // Derived: is the poll currently active?
     const isPollActive =

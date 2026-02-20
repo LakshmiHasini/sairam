@@ -4,33 +4,36 @@ import { useWallet } from '../hooks/useWallet';
 import { ROUTES } from '../utils/constants';
 
 export default function Navbar() {
-    const { isConnected, shortAddress, isConnecting, connect, disconnect } = useWallet();
+    const { isConnected, shortAddress, userRole, connect, disconnect } = useWallet();
 
     return (
         <nav className="navbar">
             <div className="navbar-inner">
                 <Link to={ROUTES.HOME} className="navbar-logo">
-                    <div className="navbar-logo-icon">🗳️</div>
                     <span className="navbar-logo-text">CampusVote</span>
                 </Link>
 
                 <ul className="navbar-nav">
-                    {[
-                        { to: ROUTES.HOME, label: 'Home' },
-                        { to: ROUTES.VOTE, label: 'Vote' },
-                        { to: ROUTES.RESULTS, label: 'Results' },
-                        { to: ROUTES.AUDIT, label: 'Audit' },
-                        { to: ROUTES.CREATE, label: 'Create Poll' },
-                    ].map(({ to, label }) => (
-                        <li key={to}>
-                            <NavLink
-                                to={to}
-                                className={({ isActive }) => (isActive ? 'active' : '')}
-                            >
-                                {label}
-                            </NavLink>
+                    <li>
+                        <NavLink to={ROUTES.HOME} className={({ isActive }) => (isActive ? 'active' : '')}>Home</NavLink>
+                    </li>
+                    <li>
+                        <NavLink to={ROUTES.VOTE} className={({ isActive }) => (isActive ? 'active' : '')}>Vote</NavLink>
+                    </li>
+                    <li>
+                        <NavLink to={ROUTES.RESULTS} className={({ isActive }) => (isActive ? 'active' : '')}>Results</NavLink>
+                    </li>
+                    <li>
+                        <NavLink to={ROUTES.AUDIT} className={({ isActive }) => (isActive ? 'active' : '')}>Audit</NavLink>
+                    </li>
+                    <li>
+                        <NavLink to={ROUTES.CREATE} className={({ isActive }) => (isActive ? 'active' : '')}>Create Poll</NavLink>
+                    </li>
+                    {isConnected && (
+                        <li>
+                            <NavLink to={ROUTES.DASHBOARD} className={({ isActive }) => (isActive ? 'active' : '')}>Dashboard</NavLink>
                         </li>
-                    ))}
+                    )}
                 </ul>
 
                 <div className="navbar-actions">
@@ -52,26 +55,23 @@ export default function Navbar() {
                             >
                                 <span className="dot-active" />
                                 {shortAddress}
+                                {userRole === 'INSTITUTION' && (
+                                    <span style={{ marginLeft: 8, background: 'var(--accent-warning)', color: '#000', padding: '2px 6px', borderRadius: 4, fontSize: 10, fontWeight: 'bold' }}>
+                                        INSTITUTION
+                                    </span>
+                                )}
                             </div>
                             <button className="btn btn-outline btn-sm" onClick={disconnect}>
                                 Disconnect
                             </button>
                         </div>
                     ) : (
-                        <button
-                            className="btn btn-primary btn-sm"
-                            onClick={connect}
-                            disabled={isConnecting}
+                        <Link
+                            to={ROUTES.DASHBOARD}
+                            className="btn btn-primary btn-reverse-hover btn-sm"
                         >
-                            {isConnecting ? (
-                                <>
-                                    <span className="spinner" style={{ width: 14, height: 14 }} />
-                                    Connecting…
-                                </>
-                            ) : (
-                                '🔗 Connect Wallet'
-                            )}
-                        </button>
+                            Dashboard Login
+                        </Link>
                     )}
                 </div>
             </div>

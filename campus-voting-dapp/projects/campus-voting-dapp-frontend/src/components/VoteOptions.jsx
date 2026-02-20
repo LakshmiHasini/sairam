@@ -29,7 +29,7 @@ export default function VoteOptions({ options, numOptions, voterStatus, onVote, 
                         <span style={{ flex: 1 }}>{label}</span>
                         {isVotedOption && (
                             <span style={{ fontSize: 13, color: 'var(--accent-success)', fontWeight: 600 }}>
-                                ✓ Your vote
+                                Your vote
                             </span>
                         )}
                     </div>
@@ -49,7 +49,7 @@ export default function VoteOptions({ options, numOptions, voterStatus, onVote, 
                             Submitting vote…
                         </>
                     ) : (
-                        '🗳️ Cast My Vote'
+                        'Cast My Vote'
                     )}
                 </button>
             )}

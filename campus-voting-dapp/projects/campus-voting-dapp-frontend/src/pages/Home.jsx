@@ -1,67 +1,111 @@
 import React, { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import PollCard from '../components/PollCard';
-import { fetchPollInfo } from '../utils/algorand';
-import { APP_ID, ROUTES } from '../utils/constants';
+import { useWallet } from '../hooks/useWallet';
+import { ROUTES } from '../utils/constants';
+import { blockchainFacade } from '../utils/blockchainFacade';
 
 const FEATURES = [
-    { icon: '🔐', title: 'One Person, One Vote', desc: 'Each wallet can only vote once, enforced on-chain via Algorand smart contract.' },
-    { icon: '🌐', title: 'Fully Transparent', desc: 'Every vote is recorded on Algorand Testnet — publicly verifiable by anyone.' },
-    { icon: '🛡️', title: 'Sybil Resistant', desc: 'Optional campus token gating ensures only verified students can participate.' },
-    { icon: '⚡', title: 'Near-Instant Results', desc: 'Votes settle in under 4 seconds on Algorand. Results update live.' },
+    { icon: '', title: 'One Person, One Vote', desc: 'Each wallet can only vote once, enforced on-chain via Algorand smart contracts for total fairness.' },
+    { icon: '', title: 'Fully Transparent', desc: 'Every vote is recorded on Algorand Testnet — publicly verifiable and auditable by anyone, anytime.' },
+    { icon: '', title: 'Sybil Resistant', desc: 'Identity verification via campus tokens ensures only verified students can participate in elections.' },
+    { icon: '', title: 'Near-Instant Results', desc: 'Votes settle in under 4 seconds on Algorand. Real-time results update as soon as a block is confirmed.' },
+    { icon: '', title: 'Low Carbon Footprint', desc: 'Algorand is carbon-negative, ensuring your campus elections are powered by sustainable technology.' },
+    { icon: '', title: 'Community Auditable', desc: 'The ledger is open for public scrutiny, ensuring that no central authority can modify the outcome.' },
 ];
 
 export default function Home() {
-    const [pollData, setPollData] = useState(null);
+    const { isConnected, connect, isConnecting } = useWallet();
+    const navigate = useNavigate();
+    const [polls, setPolls] = useState([]);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetchPollInfo().then((data) => {
-            setPollData(data);
-            setLoading(false);
-        });
+        const load = async () => {
+            setLoading(true);
+            try {
+                const data = await blockchainFacade.fetchAllPolls();
+                setPolls(data);
+            } catch (err) {
+                console.error('Error in Home load:', err);
+            } finally {
+                setLoading(false);
+            }
+        };
+        load();
     }, []);
 
-    const totalVotes = pollData?.totalVotes || 0;
-    const appIdDisplay = APP_ID > 0 ? APP_ID : '—';
+    const pollsCount = polls.length;
+    const votesCount = polls.reduce((acc, p) => acc + (p.totalVotes || 0), 0);
 
     return (
         <div>
             {/* Hero */}
             <div className="hero fade-in-up">
-                <div className="hero-eyebrow">
-                    <span>⛓️</span> Powered by Algorand Testnet
-                    {APP_ID > 0 && (
-                        <span className="badge badge-algo" style={{ marginLeft: 8 }}>
-                            App ID: {appIdDisplay}
-                        </span>
-                    )}
-                </div>
                 <h1 className="hero-title">
-                    Decentralized Voting for{' '}
-                    <span className="gradient-text">Campus Democracy</span>
+                    Decentralized Voting <br />
+                    <span className="gradient-text">for Campus Democracy</span>
                 </h1>
                 <p className="hero-subtitle">
                     Trustless, transparent, and tamper-proof elections powered by Algorand smart contracts.
                     Every vote counts. Every vote is verified.
                 </p>
-                <div className="hero-actions">
-                    <Link to={ROUTES.VOTE} className="btn btn-primary btn-lg pulse-glow">
-                        🗳️ Vote Now
-                    </Link>
-                    <Link to={ROUTES.RESULTS} className="btn btn-outline btn-lg">
-                        📊 View Results
-                    </Link>
-                </div>
             </div>
 
-            <div className="page" style={{ paddingTop: 0 }}>
-                {/* Stats */}
+            <div className="page" style={{ paddingTop: 0, marginTop: -40 }}>
+                {/* Login Sidebar / Split UI on Home */}
+                {!isConnected && (
+                    <div style={{ marginBottom: 64 }} className="fade-in-up">
+                        <div style={{ textAlign: 'center', marginBottom: 32 }}>
+                            <h2 className="section-title" style={{ fontSize: '2.5em', fontWeight: 'bold' }}>Login</h2>
+                            <p className="text-muted">Select your role to securely connect and authenticate via Pera Wallet.</p>
+                        </div>
+
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 48 }}>
+                            {/* Student Card */}
+                            <div className="glass-card" style={{ padding: 32, display: 'flex', flexDirection: 'column' }}>
+                                <h3 style={{ marginBottom: 8, fontSize: '1.4em', fontWeight: 'bold' }}>Student Login</h3>
+                                <p className="text-muted text-small" style={{ marginBottom: 20 }}>
+                                    Connect your wallet to participate in active elections. Your identity remains private, but your vote is cryptographically secured.
+                                </p>
+                                <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 24px 0', display: 'flex', flexDirection: 'column', gap: 8 }}>
+                                    {['View active polls', 'Vote (only once)', 'View results', 'Audit votes'].map(item => (
+                                        <li key={item} style={{ fontSize: 13, color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: 8 }}>
+                                            <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'var(--accent-primary)' }} />
+                                            {item}
+                                        </li>
+                                    ))}
+                                </ul>
+                                <button className="btn btn-primary-outline btn-full" style={{ marginTop: 'auto' }} onClick={() => connect('STUDENT')} disabled={isConnecting}>
+                                    Login as Student
+                                </button>
+                            </div>
+
+                            {/* Institution Card */}
+                            <div className="glass-card" style={{ padding: 32, display: 'flex', flexDirection: 'column', border: '1px solid rgba(16, 185, 129, 0.2)' }}>
+                                <h3 style={{ marginBottom: 8, fontSize: '1.4em', fontWeight: 'bold' }}>Institution Login</h3>
+                                <p className="text-muted text-small" style={{ marginBottom: 20 }}>
+                                    Access administrative tools. Deploy smart contracts, configure election rules, and monitor real-time Subledger analytics.
+                                </p>
+                                <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 24px 0', display: 'flex', flexDirection: 'column', gap: 8 }}>
+                                    {['Deploy smart contracts', 'Create polls', 'Set eligibility rules', 'End poll early (if needed)', 'View participation analytics'].map(item => (
+                                        <li key={item} style={{ fontSize: 13, color: 'var(--text-secondary)', display: 'flex', alignItems: 'center', gap: 8 }}>
+                                            <span style={{ width: 4, height: 4, borderRadius: '50%', background: 'var(--accent-success)' }} />
+                                            {item}
+                                        </li>
+                                    ))}
+                                </ul>
+                                <button className="btn btn-success-outline btn-full" style={{ marginTop: 'auto' }} onClick={() => connect('INSTITUTION')} disabled={isConnecting}>
+                                    Login as Institution
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                )}
                 <div className="stats-row fade-in-up fade-in-up-delay-1">
                     {[
-                        { value: totalVotes, label: 'Votes Cast' },
-                        { value: pollData?.numOptions || 0, label: 'Poll Options' },
-                        { value: APP_ID || '—', label: 'App ID (Testnet)' },
+                        { value: votesCount, label: 'Votes Cast' },
+                        { value: pollsCount, label: 'Active Polls' },
                         { value: '< 4s', label: 'Settlement Time' },
                     ].map(({ value, label }) => (
                         <div key={label} className="glass-card stat-card">
@@ -71,30 +115,54 @@ export default function Home() {
                     ))}
                 </div>
 
-                {/* Current Poll */}
-                <div className="section-header fade-in-up fade-in-up-delay-2">
-                    <h2 className="section-title">🗳️ Current Poll</h2>
+                {/* Active Polls List */}
+                <div className="section-header fade-in-up" style={{ marginTop: 40 }}>
+                    <h2 className="section-title">Active Elections</h2>
                     <Link to={ROUTES.CREATE} className="btn btn-outline btn-sm">
-                        + Create Poll
+                        + Create Election
                     </Link>
                 </div>
+
                 {loading ? (
                     <div className="loading-screen" style={{ minHeight: 200 }}>
                         <div className="spinner spinner-lg" />
-                        <p className="text-muted">Fetching from Algorand Testnet…</p>
+                        <p className="text-muted">Fetching live elections from Decentralized Sync Layer…</p>
                     </div>
-                ) : pollData && pollData.pollActive === 1 ? (
-                    <PollCard pollData={pollData} />
+                ) : polls.length > 0 ? (
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 24 }}>
+                        {polls.map(poll => (
+                            <div key={poll.id} className="glass-card" style={{ padding: 24, display: 'flex', flexDirection: 'column' }}>
+                                <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16 }}>
+                                    <span className="badge badge-active">Live</span>
+                                    <span className="text-small text-muted">{new Date(poll.createdAt || Date.now()).toLocaleDateString()}</span>
+                                </div>
+                                <h3 style={{ marginBottom: 12, fontSize: '1.2em' }}>{poll.question}</h3>
+                                <div style={{ marginBottom: 20, flex: 1 }}>
+                                    {poll.options.slice(0, 3).map((opt, i) => (
+                                        <div key={i} style={{ fontSize: 13, marginBottom: 4, color: 'var(--text-secondary)' }}>
+                                            • {opt}
+                                        </div>
+                                    ))}
+                                    {poll.options.length > 3 && <div className="text-small text-muted">+{poll.options.length - 3} more</div>}
+                                </div>
+                                <div style={{ display: 'flex', gap: 12 }}>
+                                    <Link to={`${ROUTES.VOTE}/${poll.id}`} className="btn btn-primary btn-sm" style={{ flex: 1, textAlign: 'center' }}>
+                                        Vote Now
+                                    </Link>
+                                    <Link to={`${ROUTES.RESULTS}/${poll.id}`} className="btn btn-outline btn-sm" style={{ flex: 1, textAlign: 'center' }}>
+                                        Results
+                                    </Link>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
                 ) : (
                     <div className="empty-state glass-card" style={{ padding: 48 }}>
-                        <div className="empty-state-icon">🗳️</div>
                         <h3>No Active Poll</h3>
                         <p style={{ color: 'var(--text-secondary)', marginTop: 8 }}>
-                            {APP_ID === 0
-                                ? 'Deploy the smart contract first and set VITE_APP_ID in frontend/.env'
-                                : 'No poll is live yet. Create one to get started!'}
+                            No poll is live yet. Create one to get started!
                         </p>
-                        <Link to={ROUTES.CREATE} className="btn btn-primary" style={{ marginTop: 20 }}>
+                        <Link to={ROUTES.CREATE} className="btn btn-primary btn-reverse-hover" style={{ marginTop: 20 }}>
                             Create First Poll
                         </Link>
                     </div>
@@ -119,7 +187,7 @@ export default function Home() {
 
                 {/* How it works */}
                 <div style={{ marginTop: 64 }}>
-                    <h2 className="section-title" style={{ marginBottom: 32 }}>How It Works</h2>
+                    <h2 className="section-title" style={{ marginBottom: 32 }}>How It Works?</h2>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
                         {[
                             { step: '01', title: 'Connect your Pera Wallet', desc: 'Link your Algorand Testnet wallet. No sign-up required.' },

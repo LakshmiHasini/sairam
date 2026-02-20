@@ -1,6 +1,7 @@
 import algosdk from 'algosdk';
 import {
     APP_ID,
+    API_URL,
     ALGOD_SERVER,
     ALGOD_PORT,
     ALGOD_TOKEN,
@@ -139,40 +140,50 @@ export async function buildCreatePollTxn(senderAddress, pollData) {
     return group[0].txn;
 }
 
-// ── Read Poll Info (simulate) ─────────────────────────────────────────────────
+// ── Read Poll Info ──────────────────────────────────────────────────
 
+/**
+ * Fetch poll info. Uses the backend API when API_URL is configured,
+ * otherwise falls back to a direct Algod call from the browser.
+ */
 export async function fetchPollInfo() {
+    // ─ Try Distributed Ledger Sync First ─
+    const LEDGER_URL = API_URL || 'http://localhost:7860';
+    if (LEDGER_URL) {
+        try {
+            console.log('📡 Fetching from Distributed Ledger Sync...');
+            const res = await fetch(`${LEDGER_URL}/poll-info`);
+            if (res.ok) {
+                const data = await res.json();
+                console.log('💎 Ledger Data Replicated:', data);
+                return data;
+            }
+        } catch (err) {
+            console.warn('⚠️ Ledger Bridge Unreachable. Falling back to On-Chain Node:', err.message);
+        }
+    }
+
+    // ─ Direct Algod fallback ─
     try {
         const appInfo = await algodClient.getApplicationByID(APP_ID).do();
         const globalState = appInfo.params['global-state'] || [];
 
         const decodeBase64 = (b64) => {
-            try {
-                return atob(b64);
-            } catch {
-                return '';
-            }
+            try { return atob(b64); } catch { return ''; }
         };
-
         const decodeUint = (b64) => {
             try {
                 const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
                 let val = BigInt(0);
                 for (const byte of bytes) val = (val << BigInt(8)) | BigInt(byte);
                 return Number(val);
-            } catch {
-                return 0;
-            }
+            } catch { return 0; }
         };
 
         const state = {};
         for (const kv of globalState) {
             const key = atob(kv.key);
-            if (kv.value.type === 1) {
-                state[key] = decodeBase64(kv.value.bytes);
-            } else {
-                state[key] = kv.value.uint;
-            }
+            state[key] = kv.value.type === 1 ? decodeBase64(kv.value.bytes) : kv.value.uint;
         }
 
         return {
@@ -229,9 +240,30 @@ export async function checkVoterStatus(address) {
     }
 }
 
-// ── Fetch vote transactions from Indexer ──────────────────────────────────────
+// ── Fetch vote transactions from Indexer (via backend or direct) ───────────────────
 
+/**
+ * Fetch vote audit transactions. Uses the backend API when API_URL is configured,
+ * otherwise falls back to a direct Indexer call from the browser.
+ */
 export async function fetchVoteTransactions(limit = 50) {
+    // ─ Try Distributed Ledger Sync First ─
+    const LEDGER_URL = API_URL || 'http://localhost:7860';
+    if (LEDGER_URL) {
+        try {
+            console.log('📡 Accessing Distributed Audit Subledger...');
+            const res = await fetch(`${LEDGER_URL}/vote-transactions?limit=${limit}`);
+            if (res.ok) {
+                const data = await res.json();
+                console.log('💎 Transaction History Replicated:', data.transactions.length);
+                return data.transactions || [];
+            }
+        } catch (err) {
+            console.warn('⚠️ Ledger Audit Unreachable. Falling back to On-Chain Node:', err.message);
+        }
+    }
+
+    // ─ Direct Indexer fallback ─
     try {
         const result = await indexerClient
             .searchForTransactions()
@@ -242,7 +274,7 @@ export async function fetchVoteTransactions(limit = 50) {
         return (result.transactions || []).map((tx) => ({
             id: tx.id,
             sender: tx.sender,
-            roundTime: tx.roundTime,
+            roundTime: tx['round-time'],
             confirmedRound: tx['confirmed-round'],
         }));
     } catch (err) {

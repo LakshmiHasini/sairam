@@ -56,7 +56,7 @@ export default function ResultsChart({ pollData }) {
         <div className="chart-grid">
             {/* Bar Chart */}
             <div className="glass-card chart-container">
-                <h3 className="chart-title">📊 Vote Distribution</h3>
+                <h3 className="chart-title">Vote Distribution</h3>
                 <ResponsiveContainer width="100%" height={240}>
                     <BarChart data={data} margin={{ top: 10, right: 10, left: -20, bottom: 0 }}>
                         <CartesianGrid strokeDasharray="3 3" stroke="rgba(255,255,255,0.05)" />
@@ -83,7 +83,7 @@ export default function ResultsChart({ pollData }) {
 
             {/* Pie Chart */}
             <div className="glass-card chart-container">
-                <h3 className="chart-title">🍕 Vote Share</h3>
+                <h3 className="chart-title">Vote Share</h3>
                 {totalVotes === 0 ? (
                     <div
                         style={{

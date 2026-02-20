@@ -30,4 +30,5 @@ export const ROUTES = {
     VOTE: '/vote',
     RESULTS: '/results',
     AUDIT: '/audit',
+    DASHBOARD: '/dashboard',
 };
