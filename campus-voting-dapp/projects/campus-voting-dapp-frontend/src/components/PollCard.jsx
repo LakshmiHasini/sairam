@@ -19,8 +19,9 @@ export default function PollCard({ pollData, showLink = true }) {
         tokenId,
     } = pollData;
 
-    const votes = [votesA, votesB, votesC, votesD].slice(0, numOptions);
-    const displayOptions = (options || []).slice(0, numOptions);
+    const limit = Number(numOptions) || 0;
+    const votes = [votesA || 0, votesB || 0, votesC || 0, votesD || 0].slice(0, limit);
+    const displayOptions = (options || []).slice(0, limit);
     const now = Math.floor(Date.now() / 1000);
     const isActive = pollActive === 1 && endTime > now;
 

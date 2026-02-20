@@ -47,16 +47,18 @@ export default function AuditTable({ transactions, isLoading }) {
                         <tr key={tx.id}>
                             <td style={{ color: 'var(--text-muted)' }}>{i + 1}</td>
                             <td>
-                                <a
-                                    href={`https://testnet.algoexplorer.io/tx/${tx.id}`}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="mono"
-                                    style={{ color: 'var(--accent-primary)', textDecoration: 'none' }}
-                                    title={tx.id}
-                                >
-                                    {tx.id.slice(0, 14)}…
-                                </a>
+                                {tx.id ? (
+                                    <a
+                                        href={`https://testnet.algoexplorer.io/tx/${tx.id}`}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="mono"
+                                        style={{ color: 'var(--accent-primary)', textDecoration: 'none' }}
+                                        title={tx.id}
+                                    >
+                                        {tx.id.slice(0, 14)}…
+                                    </a>
+                                ) : '–'}
                             </td>
                             <td className="mono" style={{ color: 'var(--text-secondary)' }}>
                                 {shortAddress(tx.sender)}
