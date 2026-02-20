@@ -43,9 +43,9 @@
   },
   "scripts": {
     "generate:app-clients": "npx algokit project link --all",
-    "dev": "./node_modules/.bin/vite",
-    "build": "./node_modules/.bin/vite build",
-    "preview": "./node_modules/.bin/vite preview"
+    "dev": "node node_modules/.bin/vite",
+    "build": "node node_modules/.bin/vite build",
+    "preview": "node node_modules/.bin/vite preview"
   },
   "eslintConfig": {
     "extends": [
