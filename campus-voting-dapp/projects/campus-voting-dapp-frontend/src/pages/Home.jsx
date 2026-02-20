@@ -105,7 +105,7 @@ export default function Home() {
                 <div className="stats-row fade-in-up fade-in-up-delay-1">
                     {[
                         { value: votesCount, label: 'Votes Cast' },
-                        { value: pollsCount, label: 'Active Polls' },
+                        { value: polls.length, label: 'Active Polls' },
                         { value: '< 4s', label: 'Settlement Time' },
                     ].map(({ value, label }) => (
                         <div key={label} className="glass-card stat-card">

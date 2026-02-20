@@ -29,7 +29,7 @@ export default function PollSelector({ onSelect, type = 'vote' }) {
             </div>
             <h3 style={{ marginBottom: 12, fontSize: '1.1em' }}>{p.question}</h3>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <span className="text-small text-muted">{p.options.length} Options</span>
+                <span className="text-small text-muted">{(p.options?.length || 0)} Options</span>
                 <span className={`btn btn-sm ${type === 'vote' ? 'btn-primary' : 'btn-outline'}`}>
                     {type === 'vote' ? 'Vote Now' : 'View Results'}
                 </span>
