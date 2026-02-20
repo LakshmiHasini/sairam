@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "This project has been generated using AlgoKit. See below for default getting started instructions.",
   "main": "index.js",
+  "workspaces": [
+    "campus-voting-dapp",
+    "campus-voting-dapp/projects/campus-voting-dapp-frontend"
+  ],
   "scripts": {
     "dev": "npm run dev --prefix campus-voting-dapp",
     "build": "npm run build --prefix campus-voting-dapp",
